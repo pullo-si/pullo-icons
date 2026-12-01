@@ -22,9 +22,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "A capital A with a check at its lower right, as word processors show spell check. The A follows text-a-underline (crossbar at 71 % of its height), 120 tall; the check is check's (short arm half the long one), 16 units clear of the A's right foot.",
-    "bold": "The A is 4 units shorter (116) and the check 4 units lower and further right: with the 24-unit stroke the check's short arm touched the A's foot.",
-    "fill": "The A's counter (the triangle above the crossbar) solid.",
-    "duotone": "Tints the A's counter, as text-a-underline-duotone."
+    "drawing": "Direction B: a lowercase abc over a check, as spell checkers show it. The letters are round, as text-aa's a: bowls of radius 22, stems 32 apart (16 clear between strokes), the b's ascender 24 above the x-height and the c open 80 degrees to the right. The check is check's proportions (short arm 0.44 of the long), centred under the letters.",
+    "bold": "Bowls of radius 20, stems 36 apart and the c 4 units further right, so 12 units stay between the strokes; the check 4 units narrower.",
+    "fill": "The bowls of a and b solid, the rest lines, as text-aa-fill fills the a's bowl.",
+    "duotone": "Tints the bowls of a and b, as text-aa-duotone."
   }
 }

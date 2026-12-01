@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "restore",
+    "undelete",
+    "undo delete",
+    "recover",
+    "put back",
+    "trash",
+    "bin",
+    "recycle bin",
+    "revert"
+  ],
+  "categories": [
+    "office",
+    "system",
+    "arrows"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "trash",
+    "trash-simple",
+    "arrow-counter-clockwise",
+    "clock-counter-clockwise",
+    "file-arrow-up"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Phosphor's trash with its two inner lines replaced by arrow-counter-clockwise at 45 % (r 39.6, arms 21.6), centred in the bin by its outline. The undo arrow says 'restore from trash' as trash-arrow-up does, for apps whose restore button is an undo. frame is null for the same reason as trash-arrow-up: lid, handle and bin lie on Phosphor's trash.",
+    "bold": "Lid, handle and body follow Phosphor's bold trash; the arrow is at 40 % so it keeps 12 units from the bin's sides.",
+    "fill": "As trash-fill: the bin solid, lid and handle lines, the arrow cut out.",
+    "duotone": "Tints the bin, as trash-duotone."
+  }
+}

@@ -25,8 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a paper cup tapering 16 units on each side, a lid drawn as one thick band that sticks out 16 units past the cup on each side (an outlined band left an 8-unit slit that closed up), with a raised top, and a sleeve marked by two lines across the cup. Picked over B (no sleeve, three steam lines from coffee above) and C (domed lid and a round label, which read as bubble tea).",
-    "fill": "Cup, lid and lid top solid; the two sleeve lines cut through as white bands with square ends, since they run out to the cup's edges.",
+    "drawing": "Direction B: a paper cup without a sleeve and three straight steam lines above it, as coffee's. The cup tapers 16 units on each side (x 72 to 184 at the top, 88 to 168 at the bottom); the lid is a band 16 units wider than the cup on each side with a solid raised top (an outlined top left a slit that closed up), and the steam lines are 28 long and 32 apart, 16 clear of the lid.",
+    "bold": "The steam keeps a 16-unit stroke (nested stroke-width) and starts 4 units lower: at 24 it turned into three blobs, as the maintainer noted.",
+    "fill": "Cup and lid solid, the steam lines.",
     "duotone": "The cup is tinted."
   }
 }

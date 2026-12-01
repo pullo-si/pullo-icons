@@ -15,17 +15,16 @@
   "phosphorRequest": null,
   "addedIn": "0.4.0",
   "neighbours": [
+    "brackets-round",
     "asterisk",
-    "asterisk-simple",
-    "brackets-square",
     "code",
     "brackets-curly",
     "text-t"
   ],
   "frame": null,
   "notes": {
-    "drawing": "A dot and an asterisk (.*), the symbol code editors put on their regex toggle. The asterisk is Phosphor asterisk's six arms at radius 64 (asterisk has 88), at the upper right, so the dot sits on the baseline at the lower left. The dot is a disc of radius 8 plus the stroke (16 in regular, 12 in thin, 20 in bold): radius 12 looked like a ball in thin.",
-    "fill": "As hash-fill and list-fill: a solid square with a smaller dot and asterisk cut out.",
-    "duotone": "Tints a disc behind the asterisk, as asterisk-duotone."
+    "drawing": "(.*) as the maintainer asked: Phosphor brackets-round's brackets (centerlines through the middle of its outlines) around a dot and an asterisk. The asterisk is asterisk's six arms at radius 36, at the upper right; the dot (a disc of radius 6 plus the stroke) sits on the baseline at the lower left, as in the reference. frame is null because of the dot and asterisk between them; overlaid on brackets-round the brackets leave 0.3 to 0.5 % of Phosphor's ink uncovered in light, regular and bold and 1.0 % in thin (edge anti-aliasing).",
+    "fill": "As brackets-round-fill: a solid box with its smaller brackets cut out, and a smaller dot and asterisk (radius 26) cut between them.",
+    "duotone": "Tints the space between the brackets, as brackets-round-duotone."
   }
 }

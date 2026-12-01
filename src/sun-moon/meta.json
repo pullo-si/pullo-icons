@@ -24,9 +24,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "A moon with sun rays on its left half, as theme toggles show it. The moon is Phosphor sun's body (r 56) with a bite at the upper right: a semicircle from 12 o'clock to 3 o'clock. The five rays are Phosphor sun's, on the side away from the bite.",
-    "bold": "The rays are sun-bold's shorter ones (16 long instead of 24).",
-    "fill": "The moon solid, the rays lines, as sun-fill.",
-    "duotone": "Tints the moon, as moon-duotone."
+    "drawing": "Direction B: a small sun at the upper left and a crescent moon at the lower right, as theme toggles show 'auto'. The sun is a disc of radius 24 with five of Phosphor sun's rays (from 56 to 72 from its centre, 16 clear of the disc), leaving out the two that point at the moon. The moon is a circle of radius 52 with a bite at the upper right (a semicircle from 12 to 3 o'clock, as the round-1 moon), 16 units clear of the sun.",
+    "bold": "Rays 12 long instead of 16 and the moon 4 units smaller (r 48), so the 24-unit stroke keeps 12 units between rays and disc and 16 between sun and moon.",
+    "fill": "Sun disc and moon solid, the rays lines, as sun-fill.",
+    "duotone": "Tints the sun disc and the moon."
   }
 }

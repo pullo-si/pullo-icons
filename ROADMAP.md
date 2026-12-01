@@ -193,7 +193,7 @@ to `guitar` at 16 px.
 | `sun-moon`, `trash-arrow-up`, `replace`, `regex`, `spell-check`, `chart-gantt` | none | in progress |
 | `router` | #572 | in progress |
 | `section-sign` | #779 | in progress |
-| `line-width` | #694 | in progress |
+| `line-weight` (was `line-width`) | #694 | in progress |
 | `money-bag` | #605 | in progress |
 | `gift-card` | #899 | in progress |
 | `package-open` | #506 | in progress |

@@ -23,8 +23,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Three bars of a Gantt chart, each starting where the one above is half done. As in chart-bar-horizontal, the bars are 48 tall and share their edges; they are 96 long and step 48 to the right. No axis: with chart-bar-horizontal's axis on the left the steps read as a flag.",
-    "fill": "The bars solid, as chart-bar-horizontal-fill.",
-    "duotone": "Tints the middle bar, as chart-bar-horizontal-duotone."
+    "drawing": "Direction B: chart-bar-horizontal's axis on the left and three separate task bars, each starting while the one above is still running. The bars are 40 tall (24 open inside, round 1's 32 closed up at 16 px) and 64 long, stepping 40 to the right, 12 apart; together they span the axis (32 to 224).",
+    "bold": "Bars 36 tall and 10 apart, 4 units further right and longer, so they still fit the axis with the 24 stroke.",
+    "fill": "The axis a line, the bars solid, as chart-bar-horizontal-fill.",
+    "duotone": "Tints the bars."
   }
 }

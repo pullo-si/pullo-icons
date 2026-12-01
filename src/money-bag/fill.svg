@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <path d="M104 80C64 104 40 140 40 172A44 44 0 0 0 84 216H172A44 44 0 0 0 216 172C216 140 192 104 152 80Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M108 80L88 40H168L148 80Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M96 80H160" fill="none" stroke="currentColor"/>
-    <circle cx="128" cy="160" r="24" fill="none" stroke="#fff"/>
+    <path d="M88 88C56 104 32 140 32 172A44 44 0 0 0 76 216H168C196 216 208 196 208 168C208 132 176 100 120 88Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M88 88C88 72 72 64 72 52A12 12 0 0 1 84 40H124A12 12 0 0 1 136 52C136 64 120 72 120 88Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M120 88C132 88 144 84 148 72" fill="none" stroke="currentColor"/>
+    <path d="M140 140V198C140 216.78 163.28 232 192 232C220.72 232 244 216.78 244 198V140C244 121.22 220.72 106 192 106C163.28 106 140 121.22 140 140Z" fill="#fff" stroke="#fff"/>
+    <path d="M156 140V198C156 207.94 172.12 216 192 216C211.88 216 228 207.94 228 198V140C228 130.06 211.88 122 192 122C172.12 122 156 130.06 156 140Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M144 140H156C156 149.94 172.12 158 192 158C211.88 158 228 149.94 228 140H240M144 169H156C156 178.94 172.12 187 192 187C211.88 187 228 178.94 228 169H240" fill="none" stroke="#fff"/>
   </g>
 </svg>

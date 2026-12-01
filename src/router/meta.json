@@ -26,9 +26,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a flat box (hard-drives' 8-radius corners, 64 high, x 32 to 224) with two straight antennas up from its top and a row of three LEDs on the front. Picked over B (three splayed antennas, a port slot and one LED) and C (box with wifi arcs above), which read less like a router at 16 px.",
+    "drawing": "Following the maintainer's reference: a wide box (x 32 to 224, 64 high, corner radius 16 as the reference's rounder corners) standing on two small feet, two antennas leaning 12 units outwards from its top, and three LEDs at the left of the front (discs of radius 4 plus the stroke, 40 apart, 16 clear of each other and of the box). The feet are filled rectangles 16 wide under the stroke, so they stay attached to the box and stick out 16 units in every weight.",
     "bold": "The LEDs are discs of radius 12 without a stroke (a radius-4 circle under a 24 stroke leaves a pinhole), so 8 units stay between them and the box.",
-    "fill": "Box solid with the LEDs cut out as white discs; the antennas stay lines.",
+    "fill": "Box and feet solid, the LEDs cut out as white discs; the antennas stay lines.",
     "duotone": "The box is tinted."
   }
 }
