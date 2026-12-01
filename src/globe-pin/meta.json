@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "location",
+    "world map",
+    "global location",
+    "international",
+    "worldwide",
+    "address",
+    "place",
+    "region",
+    "geolocation",
+    "travel"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "globe",
+    "globe-x",
+    "map-pin",
+    "globe-hemisphere-west",
+    "map-pin-area"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "globe-x's layout: Phosphor's globe with its lower-right quarter given to a badge, here a map-pin (map-pin's shape at 0.45, head radius 36 centred at 184, 164, with a dot) in place of the x. The globe's ring, right meridian and lower line stop 32 units from the pin's centerline (16 clear between the edges in regular); the right meridian ends on the upper line, the ring at the bottom where globe-x's does.",
+    "frame": "The globe matches Phosphor's (0.24 % of its ink uncovered at regular before the cut); frame is null because the badge leaves a quarter of it out.",
+    "fill": "globe-x-fill: the crescent left of the left meridian solid, the other lines as lines; the pin solid with a white dot.",
+    "duotone": "globe-x-duotone tints the whole disc; here the disc stops 16 units clear of the pin and the pin is tinted too."
+  }
+}

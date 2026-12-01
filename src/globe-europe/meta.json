@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "globe",
+    "earth",
+    "world",
+    "europe",
+    "africa",
+    "emea",
+    "international",
+    "planet",
+    "region",
+    "hemisphere"
+  ],
+  "categories": [
+    "maps & travel",
+    "nature"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/830",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "globe-hemisphere-east",
+    "globe-hemisphere-west",
+    "globe",
+    "globe-simple"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Drawn as Phosphor's globe-hemisphere-east and -west are: the ring (globe's, radius 96) and straight coastlines with rounded joins that run into the ring. The coasts are an orthographic view centred on 15° E, 22° N, enlarged so the land runs off the edge, then simplified: the west coast of Europe and Africa from the top of the ring to the bottom, Africa's east coast and the Horn running out to the right (Arabia and Asia), and the Mediterranean as a closed lake. Every corner keeps 32 units from the ring and from the other coasts (16 clear in regular); the Mediterranean is drawn taller than it is so its counter stays open.",
+    "fill": "As globe-hemisphere-east-fill: the land solid, the sea white, the ring as a line; the Mediterranean is a white hole the size of its centerline.",
+    "duotone": "The land tinted, as the hemisphere icons.",
+    "bold": "The Mediterranean is drawn larger (64 by 40 instead of 56 by 32) so its counter stays open at 24; it still keeps 30 units from Iberia's coast."
+  }
+}

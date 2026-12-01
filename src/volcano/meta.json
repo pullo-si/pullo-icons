@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "volcano",
+    "eruption",
+    "lava",
+    "magma",
+    "crater",
+    "mountain",
+    "smoke",
+    "geology",
+    "natural disaster"
+  ],
+  "categories": [
+    "nature",
+    "maps & travel"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/1119",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "mountains",
+    "fire",
+    "cloud",
+    "tree-evergreen"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A cone on mountains' ground line (y 200), slopes at mountains' angle, cut flat at the top with an open crater (a shallow notch, 16 deep), and three wisps of smoke above it, 32 apart as Phosphor's coffee steam: a long one in the middle (a double S, up to y 24) and two short ones, with a small swing (5 units) so they stay apart at 16 px. They start 32 above the rim. Fuller S-curves were tried: at 16 px the three ran together into one dark patch.",
+    "fill": "As mountains-fill: the cone solid, the ground line and smoke as lines.",
+    "duotone": "The cone tinted, as mountains-duotone.",
+    "bold": "The side wisps move out to x 88 and 168 (40 from the middle one): at 24 the gaps of 32 closed up."
+  }
+}

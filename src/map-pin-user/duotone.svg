@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g opacity=".2" stroke-linejoin="round">
+    <path d="M128 24A80 80 0 0 0 48 104C48 176 128 232 128 232S208 176 208 104A80 80 0 0 0 128 24Z" fill="currentColor"/>
+  </g>
+</svg>

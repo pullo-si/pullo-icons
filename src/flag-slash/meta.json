@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "unflag",
+    "remove flag",
+    "unreport",
+    "unmark",
+    "no flag",
+    "flag off",
+    "clear flag"
+  ],
+  "categories": [
+    "maps & travel",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "flag",
+    "bell-slash",
+    "eye-slash",
+    "flag-pennant",
+    "cloud-slash"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Phosphor's flag (0.41 % of its ink uncovered at regular) with the bell-slash slash. The pole stays whole and meets the slash at its top; the lower wave runs into the slash; the upper wave and the right edge stop 32 units from it. The bit of upper wave between the pole and the slash (8 units long) is left out: it was a pip in the corner.",
+    "frame": "null: the slash cuts away a third of the flag, so the overlay would only count the cut.",
+    "fill": "flag-fill with map-pin-slash's cut: a white band on the upper-right side of the slash, the pole and slash drawn over it.",
+    "duotone": "flag-duotone's tint (the cloth), cut along the slash as in map-pin-slash."
+  }
+}

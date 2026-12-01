@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "location error",
+    "invalid location",
+    "forbidden place",
+    "remove location",
+    "delete place",
+    "not allowed",
+    "wrong address",
+    "closed",
+    "location",
+    "place",
+    "address",
+    "gps",
+    "marker",
+    "geolocation"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/406",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "map-pin",
+    "map-pin-plus",
+    "x-circle",
+    "globe-x",
+    "map-pin-area"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
+    "drawing": "Phosphor's map-pin with its ring replaced by an x, centred where map-pin-plus centres its plus (128, 104). The x's arms reach 24 units each way on both axes, x-circle's x scaled to the pin's smaller inside: next to map-pin-plus (arms 32 on the axes) it looks the same size.",
+    "fill": "map-pin-plus-fill: solid pin, x cut out at regular width.",
+    "duotone": "The whole pin tinted, as map-pin-plus-duotone.",
+    "request": "homepage#406 asks for a pin with an x for a forbidden or invalid location; Phosphor answered that a slashed map-pin is in its backlog (we ship map-pin-slash for that). The x is the other half of the request: an error or removed place, not a disabled one."
+  }
+}

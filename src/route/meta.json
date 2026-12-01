@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "route",
+    "directions",
+    "itinerary",
+    "journey",
+    "trip",
+    "navigation",
+    "from to",
+    "path",
+    "road",
+    "commute",
+    "waypoint"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/1046",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "path",
+    "map-pin",
+    "navigation-arrow",
+    "map-trifold",
+    "signpost"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A start point (a ring, radius 20, centre 64, 200) and a destination (map-pin at 0.375, head centred at 192, 68, with a dot) joined by an S of three straight runs and two half-turns (radius 28), the language of Phosphor's path. The difference from path is the pin at the far end: from here to that place. The path runs into the ring, as path's does; its top run stops 34 units short of the pin and the turn below passes 17 clear of the pin's point.",
+    "fill": "As path-fill: the ring becomes a solid dot; the pin solid with a white dot.",
+    "duotone": "Inside the ring and the pin tinted, as path-duotone tints the ring.",
+    "bold": "No dot in the pin: at 24 the dot and the pin's ring met in a white sliver."
+  }
+}

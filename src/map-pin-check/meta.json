@@ -1,0 +1,36 @@
+{
+  "tags": [
+    "location confirmed",
+    "visited",
+    "checked in",
+    "arrived",
+    "verified address",
+    "destination reached",
+    "done",
+    "location",
+    "place",
+    "address",
+    "gps",
+    "marker",
+    "geolocation"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "map-pin",
+    "map-pin-plus",
+    "check-circle",
+    "shield-check",
+    "map-pin-area"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
+    "drawing": "Phosphor's map-pin with its ring replaced by check-circle's check, a little smaller (72 by 48 instead of 80 by 56) to fit the pin's inside, its box centred on (128, 104) where map-pin-plus centres its plus.",
+    "fill": "map-pin-plus-fill: solid pin, check cut out at regular width.",
+    "duotone": "The whole pin tinted, as map-pin-plus-duotone."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "tags": [
+    "my location",
+    "user location",
+    "person",
+    "contact address",
+    "meeting point",
+    "friend nearby",
+    "you are here",
+    "profile",
+    "location",
+    "place",
+    "address",
+    "gps",
+    "marker",
+    "geolocation"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "map-pin",
+    "map-pin-plus",
+    "user-circle",
+    "user",
+    "map-pin-area"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
+    "drawing": "user-circle drawn in the pin: a head (radius 22, centre 128, 90) in place of the ring and shoulders as an arc (radius 60, centre 128, 172) that touches the head and runs into the pin's sides, as user-circle's shoulders run into its circle. A floating head and short shoulders were tried: the shoulders' ends came within 4 units of the pin and the person read smaller than user-circle's at 16 px.",
+    "fill": "Solid pin with the head and the shoulder line cut out; the shoulder line stops 16 units inside the pin's centerline so the round white caps end inside the solid, leaving the wall whole.",
+    "duotone": "The whole pin tinted, as map-pin-plus-duotone."
+  }
+}

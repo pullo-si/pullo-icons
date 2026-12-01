@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "waterfall",
+    "falls",
+    "cascade",
+    "river",
+    "water",
+    "stream",
+    "nature",
+    "park",
+    "landscape"
+  ],
+  "categories": [
+    "nature",
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "waves",
+    "drop",
+    "mountains",
+    "shower"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Two streams that run in from the left and turn over the edge of a rock ledge (concentric turns, radius 40 and 8, so they stay 32 apart), fall straight, and stop 36 above a short pool wave (two humps in waves' curve). The ledge (a step, 32 below and left of the inner stream) says it is a fall and not a bent pipe: without it the two streams read as plumbing at 16 px.",
+    "fill": "The water between the two streams solid; the ledge and the pool as lines.",
+    "duotone": "The water between the streams tinted."
+  }
+}

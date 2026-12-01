@@ -1,0 +1,38 @@
+{
+  "tags": [
+    "favorite place",
+    "saved location",
+    "starred",
+    "highlight",
+    "landmark",
+    "point of interest",
+    "featured location",
+    "rated",
+    "location",
+    "place",
+    "address",
+    "gps",
+    "marker",
+    "geolocation"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "map-pin",
+    "map-pin-plus",
+    "calendar-star",
+    "star",
+    "shield-star"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
+    "drawing": "Phosphor's map-pin with its ring replaced by a five-pointed star, outer radius 44, inner radius half the outer (rounder than Phosphor's 0.485 star so the counter stays open), centred at (128, 108) so its box sits on the pin's centre (128, 104).",
+    "bold": "The star is solid (outer radius 40): at 24 its counter closes up anyway, as user-circle-star's.",
+    "fill": "calendar-star-fill: solid pin, the star a solid white hole 4 units outside the centerline.",
+    "duotone": "The whole pin tinted, as map-pin-plus-duotone."
+  }
+}
