@@ -1,0 +1,35 @@
+{
+  "tags": [
+    "money bag",
+    "sack",
+    "bag of money",
+    "cash",
+    "savings",
+    "funds",
+    "wealth",
+    "budget",
+    "loot",
+    "treasure",
+    "finance",
+    "coin"
+  ],
+  "categories": [
+    "commerce",
+    "finances"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/605",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "coins",
+    "piggy-bank",
+    "wallet",
+    "money",
+    "bag"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a sack with a rounded body (corner radius 44 at the bottom), a band tied round the neck that sticks out 8 units on each side, the cloth flaring above it, and a plain coin (a circle of radius 24) on the front so it works for any currency. Picked over B (smaller sack with a coin badge in the lower right) and C (sack with the generic currency sign ¤ and a bow of string).",
+    "fill": "Body, neck band and top solid; the coin cut as a white ring.",
+    "duotone": "The body is tinted."
+  }
+}

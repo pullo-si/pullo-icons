@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "router",
+    "wifi",
+    "wireless",
+    "modem",
+    "access point",
+    "internet",
+    "network",
+    "connection",
+    "lan",
+    "hotspot"
+  ],
+  "categories": [
+    "communications",
+    "technology & development"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/572",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "wifi-high",
+    "hard-drives",
+    "network",
+    "hard-drive",
+    "desktop-tower"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a flat box (hard-drives' 8-radius corners, 64 high, x 32 to 224) with two straight antennas up from its top and a row of three LEDs on the front. Picked over B (three splayed antennas, a port slot and one LED) and C (box with wifi arcs above), which read less like a router at 16 px.",
+    "bold": "The LEDs are discs of radius 12 without a stroke (a radius-4 circle under a 24 stroke leaves a pinhole), so 8 units stay between them and the box.",
+    "fill": "Box solid with the LEDs cut out as white discs; the antennas stay lines.",
+    "duotone": "The box is tinted."
+  }
+}

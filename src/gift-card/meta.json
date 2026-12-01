@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "gift card",
+    "voucher",
+    "gift voucher",
+    "coupon",
+    "present",
+    "store credit",
+    "card",
+    "ribbon",
+    "bow",
+    "reward"
+  ],
+  "categories": [
+    "commerce",
+    "finances"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/899",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "credit-card",
+    "gift",
+    "ticket",
+    "identification-card"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: credit-card's card (x 24 to 232, corner radius 8), moved 24 down to make room for a bow that sits on its top edge, with one ribbon running down through the card under the bow. The ribbon is off to the left, so the card stays a wide card and does not read as gift's box. Picked over B (ribbon cross with the bow inside the card) and C (bow inside the card next to an amount line). No frame check: the card has no stripe.",
+    "bold": "The bow keeps the regular stroke (16, a nested stroke-width the build keeps): at 24 its loops close into two blobs.",
+    "fill": "Card solid with the ribbon cut through it as a white band with square ends (it runs out to the bottom edge); the bow solid.",
+    "duotone": "The card is tinted."
+  }
+}

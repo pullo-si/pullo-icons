@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "coffee to go",
+    "takeaway",
+    "takeout",
+    "paper cup",
+    "disposable cup",
+    "latte",
+    "cafe",
+    "drink",
+    "beverage",
+    "to go"
+  ],
+  "categories": [
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/873",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "coffee",
+    "coffee-bean",
+    "beer-bottle",
+    "wine",
+    "pint-glass"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a paper cup tapering 16 units on each side, a lid drawn as one thick band that sticks out 16 units past the cup on each side (an outlined band left an 8-unit slit that closed up), with a raised top, and a sleeve marked by two lines across the cup. Picked over B (no sleeve, three steam lines from coffee above) and C (domed lid and a round label, which read as bubble tea).",
+    "fill": "Cup, lid and lid top solid; the two sleeve lines cut through as white bands with square ends, since they run out to the cup's edges.",
+    "duotone": "The cup is tinted."
+  }
+}

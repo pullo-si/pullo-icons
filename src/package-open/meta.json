@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "package open",
+    "open box",
+    "unboxing",
+    "unpack",
+    "delivery",
+    "parcel",
+    "shipping",
+    "carton",
+    "received",
+    "box"
+  ],
+  "categories": [
+    "commerce",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/506",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "package",
+    "archive",
+    "gift",
+    "cube"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: Phosphor's package at its isometric slope (0.55), made a little smaller (half-width 80, sides 64 high, its 8-radius bottom corner kept), with the top open and the two back flaps standing up and out from the back edges. The front flaps are left out so the opening stays readable at 16 px. Picked over B (the lid lifted off above the box) and C (all four flaps spread out, crowded at 16 px).",
+    "fill": "Box and flaps solid; the opening is a white hole inside the rim, as package-fill cuts its top face.",
+    "duotone": "The left face is tinted, as in package-duotone."
+  }
+}
