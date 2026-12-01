@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "restore",
+    "undelete",
+    "recover",
+    "put back",
+    "trash",
+    "bin",
+    "recycle bin",
+    "undo delete"
+  ],
+  "categories": [
+    "office",
+    "system",
+    "arrows"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "trash",
+    "trash-simple",
+    "file-arrow-up",
+    "folder-plus",
+    "arrow-counter-clockwise"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Phosphor's trash with its two inner lines replaced by file-arrow-up's arrow (32-unit head), centred in the bin. frame is null because Phosphor's trash has two inner lines where ours has the arrow; overlaid on trash, lid, handle and bin cover Phosphor's exactly in every weight and only the inner lines show.",
+    "bold": "Lid, handle and body follow Phosphor's bold trash (lid 4 units lower, handle 4 higher); the arrow is 8 units shorter with a 28-unit head so it keeps clear of lid and floor.",
+    "fill": "As trash-fill: the bin solid, lid and handle lines, the arrow cut out.",
+    "duotone": "Tints the bin, as trash-duotone."
+  }
+}

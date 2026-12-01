@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "theme",
+    "dark mode",
+    "light mode",
+    "appearance",
+    "theme toggle",
+    "day night",
+    "color scheme",
+    "auto theme"
+  ],
+  "categories": [
+    "system",
+    "weather"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "sun",
+    "moon",
+    "sun-dim",
+    "moon-stars",
+    "circle-half"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A moon with sun rays on its left half, as theme toggles show it. The moon is Phosphor sun's body (r 56) with a bite at the upper right: a semicircle from 12 o'clock to 3 o'clock. The five rays are Phosphor sun's, on the side away from the bite.",
+    "bold": "The rays are sun-bold's shorter ones (16 long instead of 24).",
+    "fill": "The moon solid, the rays lines, as sun-fill.",
+    "duotone": "Tints the moon, as moon-duotone."
+  }
+}

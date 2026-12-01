@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "gantt",
+    "timeline",
+    "schedule",
+    "project plan",
+    "roadmap",
+    "tasks",
+    "chart"
+  ],
+  "categories": [
+    "office",
+    "finances"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "chart-bar-horizontal",
+    "chart-bar",
+    "kanban",
+    "calendar",
+    "rows"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Three bars of a Gantt chart, each starting where the one above is half done. As in chart-bar-horizontal, the bars are 48 tall and share their edges; they are 96 long and step 48 to the right. No axis: with chart-bar-horizontal's axis on the left the steps read as a flag.",
+    "fill": "The bars solid, as chart-bar-horizontal-fill.",
+    "duotone": "Tints the middle bar, as chart-bar-horizontal-duotone."
+  }
+}

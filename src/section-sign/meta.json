@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "section",
+    "section sign",
+    "paragraph",
+    "law",
+    "legal",
+    "clause",
+    "article",
+    "typography"
+  ],
+  "categories": [
+    "editor"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/779",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "paragraph",
+    "text-t",
+    "currency-dollar",
+    "hash",
+    "text-align-left"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "The § built the way Phosphor builds its $: semicircles (r 28) joined by short straight lines (24), a stadium in the middle and a hook above and below that ends at 30 degrees. From 44 to 212, as tall as paragraph. (Three plain circles made it narrower than $ and ¶.)",
+    "fill": "The middle loop solid, as paragraph-fill fills its bowl.",
+    "duotone": "Tints the middle loop, as paragraph-duotone tints its bowl."
+  }
+}

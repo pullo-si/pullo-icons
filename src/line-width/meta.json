@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "stroke width",
+    "line weight",
+    "stroke weight",
+    "thickness",
+    "border width",
+    "pen size",
+    "line thickness"
+  ],
+  "categories": [
+    "design",
+    "editor"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/694",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "text-align-left",
+    "list",
+    "equals",
+    "pencil-simple-line",
+    "paint-brush"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Three lines of increasing weight, from 40 to 216 as text-align-left's. The first is a plain stroke; the second and third are filled rectangles 12 and 24 high, so they are always 12 and 24 units thicker than the weight's stroke (thin 8/20/32, regular 16/28/40, bold 24/36/48) and the steps show in every weight. 32 units between the lines in regular.",
+    "fill": "As list-fill: a solid square with shorter lines cut out.",
+    "duotone": "Tints the square behind the lines, as equals-duotone."
+  }
+}

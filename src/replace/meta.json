@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "find and replace",
+    "replace",
+    "substitute",
+    "search and replace",
+    "swap text",
+    "rename",
+    "editor"
+  ],
+  "categories": [
+    "editor",
+    "arrows"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "swap",
+    "arrows-left-right",
+    "text-aa",
+    "textbox",
+    "arrow-elbow-down-right"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A lowercase a, an elbow arrow and a lowercase b: the a becomes the b, as editors show replace. The letters are a circle (r 32) and a stem; the arrow is arrow-elbow-down-right's with a 24-unit head, 16 units clear of both letters.",
+    "bold": "The arrow starts 8 units lower and has a 20-unit head ending 12 units sooner: with the thicker stroke the head nearly touched the b.",
+    "fill": "As sort-alphabetical-ascending-fill: the arrowhead solid, the letters stay lines.",
+    "duotone": "Tints the letters' bowls, as text-aa-duotone tints its a."
+  }
+}

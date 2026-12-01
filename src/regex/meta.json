@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "regular expression",
+    "regex",
+    "pattern",
+    "match",
+    "wildcard",
+    "search",
+    "code"
+  ],
+  "categories": [
+    "technology & development",
+    "editor"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "asterisk",
+    "asterisk-simple",
+    "brackets-square",
+    "code",
+    "brackets-curly",
+    "text-t"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A dot and an asterisk (.*), the symbol code editors put on their regex toggle. The asterisk is Phosphor asterisk's six arms at radius 64 (asterisk has 88), at the upper right, so the dot sits on the baseline at the lower left. The dot is a disc of radius 8 plus the stroke (16 in regular, 12 in thin, 20 in bold): radius 12 looked like a ball in thin.",
+    "fill": "As hash-fill and list-fill: a solid square with a smaller dot and asterisk cut out.",
+    "duotone": "Tints a disc behind the asterisk, as asterisk-duotone."
+  }
+}

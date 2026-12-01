@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "spelling",
+    "spell check",
+    "proofread",
+    "grammar",
+    "abc",
+    "typo",
+    "text check"
+  ],
+  "categories": [
+    "editor"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "text-aa",
+    "text-a-underline",
+    "text-t",
+    "check",
+    "list-checks"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "A capital A with a check at its lower right, as word processors show spell check. The A follows text-a-underline (crossbar at 71 % of its height), 120 tall; the check is check's (short arm half the long one), 16 units clear of the A's right foot.",
+    "bold": "The A is 4 units shorter (116) and the check 4 units lower and further right: with the 24-unit stroke the check's short arm touched the A's foot.",
+    "fill": "The A's counter (the triangle above the crossbar) solid.",
+    "duotone": "Tints the A's counter, as text-a-underline-duotone."
+  }
+}
