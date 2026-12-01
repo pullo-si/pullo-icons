@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "add alarm",
+    "new alarm",
+    "set alarm",
+    "reminder",
+    "wake up",
+    "schedule"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "alarm",
+    "clock-user",
+    "user-circle-plus",
+    "calendar-plus",
+    "timer"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's alarm (ring radius 88 at 128, 136, bells and hands as drawn).",
+    "drawing": "user-circle-plus's plus (48 wide) at the bottom right, centred at (200, 200): the bells take the top corners where clock-plus has its plus. The ring stops 60.4 units from the plus's centre, as in clock-plus.",
+    "fill": "alarm-fill with a white disc (radius 52) behind the badge, then the badge stroked.",
+    "duotone": "The face is tinted, as in alarm-duotone."
+  }
+}

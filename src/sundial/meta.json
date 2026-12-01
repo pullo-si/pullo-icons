@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "sun clock",
+    "solar time",
+    "shadow",
+    "ancient",
+    "garden",
+    "history",
+    "time of day",
+    "daylight"
+  ],
+  "categories": [
+    "objects",
+    "weather"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "sun-horizon",
+    "mountains",
+    "hourglass",
+    "clock",
+    "sun"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "The gnomon in side view: a right triangle (64 to 176, 80 to 208) standing on the dial line, with the sun at the top right (radius 32 at 184, 72) on the side its slope faces. Few strokes, like sun-horizon. Alternatives: a garden sundial on a pedestal (plate, gnomon, column, base) and the dial seen as a half disc with hour marks and gnomon.",
+    "fill": "The gnomon and the sun solid, the dial line stroked.",
+    "duotone": "The gnomon and the sun are tinted."
+  }
+}

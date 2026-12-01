@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "shift",
+    "working hours",
+    "attendance",
+    "timesheet",
+    "availability",
+    "schedule",
+    "time tracking",
+    "employee hours"
+  ],
+  "categories": [
+    "people",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "user",
+    "user-gear",
+    "user-plus",
+    "clock-user",
+    "clock"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Head and shoulders of Phosphor's user-plus and our user-x (head r 60 at 108, 100; shoulders r 108.2).",
+    "drawing": "A clock badge (radius 36, hands 16 long) at the bottom right, centred at (200, 192), 34 units clear of the head. user-gear's place right of the head has room only for a clock of radius 20, too small to read; the badge overlaps the shoulder instead, the way clock-user's person overlaps the clock. The shoulders stop 32 units from the ring, at (137.93, 164.22).",
+    "bold": "The frame is bold (24); the clock badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock: at 24 ring and hands close into a disc with a notch.",
+    "fill": "user-x's fill (solid head and shoulders) with a white disc (radius 60) behind the badge, then the clock solid with its hands cut out, as in clock-fill.",
+    "duotone": "The head is tinted, as in user-duotone."
+  }
+}

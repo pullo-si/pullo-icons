@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "edit time",
+    "reschedule",
+    "adjust time",
+    "change schedule",
+    "edit timesheet",
+    "time entry"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-plus",
+    "pencil-simple",
+    "calendar-blank"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "pencil-simple's pencil without its band line (it closes the end up at this size), 45°, 25.46 wide centre to centre, in a 54-unit square (172 to 226, 32 to 86), so the tip stays 44 units from the hands.",
+    "fill": "clock-fill with the badge's shape cut 16 units wider than its stroke (a white copy at width 48), then the badge stroked. A disc round the whole badge would reach the hands.",
+    "bold": "The badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock: at 24 its inside closes up.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

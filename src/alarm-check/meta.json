@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "alarm set",
+    "alarm on",
+    "reminder done",
+    "wake up",
+    "confirmed",
+    "dismissed"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "alarm",
+    "clock-user",
+    "user-circle-check",
+    "calendar-check",
+    "timer"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's alarm (ring radius 88 at 128, 136, bells and hands as drawn).",
+    "drawing": "user-circle-check's check moved to the bottom right (184, 200 to 232, 184), where alarm-plus has its plus. The ring stops 32 units from the check.",
+    "fill": "alarm-fill with a white disc (radius 53) behind the badge, then the badge stroked.",
+    "duotone": "The face is tinted, as in alarm-duotone."
+  }
+}

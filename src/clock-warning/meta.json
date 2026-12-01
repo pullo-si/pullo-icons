@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "overdue",
+    "deadline",
+    "late",
+    "time alert",
+    "due soon",
+    "expiring",
+    "reminder"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-plus",
+    "warning-circle",
+    "clock-countdown"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "The exclamation mark of chat-warning, shortened for a badge: a 28-unit line and the dot 32 below its end (16 clear), centred on x 200. The ring stops 32 units from the dot, 2 units shorter than clock-plus's.",
+    "fill": "clock-fill with the badge's shape cut 16 units wider than its stroke (a white copy at width 48), then the badge stroked. A disc round the whole badge would reach the hands.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

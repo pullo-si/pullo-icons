@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "alarm off",
+    "no alarm",
+    "disable alarm",
+    "silent",
+    "mute alarm",
+    "dismiss"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "alarm",
+    "bell-slash",
+    "eye-slash",
+    "bell-simple-slash",
+    "timer"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's alarm (ring radius 88 at 128, 136, bells and hands as drawn). The ring's upper-right half stops 32 units from the slash; the lower-left half runs into it.",
+    "drawing": "The bell-slash slash would start on the left bell, so it starts where it meets the ring (72.9, 67.39), 21 units clear of the bell, and ends at (208, 216) as usual. The hands point down and left, as in our clock-slash, so the slash doesn't cut them to stubs.",
+    "fill": "alarm-fill cut by a white band 16 units wide on the upper-right side of the slash; the hands are cut out.",
+    "duotone": "The face is tinted and stops at the slash on its upper-right side."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "no time limit",
+    "timeout off",
+    "no waiting",
+    "loading off",
+    "unlimited",
+    "expired",
+    "time off"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "hourglass",
+    "hourglass-simple",
+    "bell-slash",
+    "eye-slash",
+    "timer"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's hourglass (centerline x 64 to 192, y 32 to 224, corners r 8, waist at 128, 128) with the bell-slash slash.",
+    "drawing": "The slash runs within 14 units of the hourglass's top-left to bottom-right diagonal, so that diagonal is left out and the slash stands in for it. Cut by the usual rule (upper-right pieces stop 32 units from the slash) the other diagonal broke into two pieces and the icon read as a 'Z'; it crosses the slash whole, as the waist. The top-left and bottom-right corners follow the rule: the top bar starts 32 units from the slash, the left side's lower part and the bottom-right corner run into it.",
+    "fill": "hourglass-fill, cut by a white band 16 units wide on the upper-right side of the slash.",
+    "duotone": "Both bulbs tinted, stopping at the slash on its upper-right side."
+  }
+}

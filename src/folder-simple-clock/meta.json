@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "recent",
+    "history",
+    "scheduled",
+    "archive",
+    "pending",
+    "backup",
+    "sync later",
+    "last modified"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/966",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "folder-simple",
+    "folder-simple-user",
+    "folder-simple-lock",
+    "folder-simple-plus",
+    "clock"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's folder-simple, cut as in folder-simple-user: the right side ends at y 120, the bottom at x 120.",
+    "drawing": "folder-simple-user with a clock instead of the person: calendar-clock's clock (radius 40, hands 18 long) centred at (188, 184), 72 and 73 units from the cut ends.",
+    "bold": "The frame is bold (24); the clock badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock: at 24 ring and hands close into a disc with a notch.",
+    "fill": "folder-simple-fill with a white disc (radius 64) behind the badge, then the clock solid with its hands cut out.",
+    "duotone": "The folder is tinted as in folder-simple-duotone, without the part under the badge."
+  }
+}

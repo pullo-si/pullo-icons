@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "on time",
+    "done",
+    "completed",
+    "time approved",
+    "punctual",
+    "schedule confirmed",
+    "timesheet approved"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-check",
+    "user-circle-plus",
+    "check-circle"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "The check of user-circle-check at the same place (184, 56 to 232, 40).",
+    "fill": "clock-fill with a white disc (radius 53) behind the badge, then the badge stroked, as in clock-plus.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

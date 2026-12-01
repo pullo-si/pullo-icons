@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "overdue",
+    "expired",
+    "timeout",
+    "late",
+    "cancel schedule",
+    "missed",
+    "time out"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-plus",
+    "x-circle",
+    "clock-countdown"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "An x 40 units wide on the plus's centre (200, 56), five sixths of the plus, as in user-x.",
+    "fill": "clock-fill with a white disc (radius 53) behind the badge, then the badge stroked, as in clock-plus.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

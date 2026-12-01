@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "paused",
+    "pause timer",
+    "on hold",
+    "break",
+    "suspended",
+    "waiting",
+    "time tracking"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-plus",
+    "pause-circle",
+    "timer"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "Two bars 40 long and 32 apart (16 clear at regular, 8 in bold), centred on the plus's centre (200, 56).",
+    "fill": "clock-fill with a white disc (radius 50) behind the badge, then the badge stroked, as in clock-plus.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

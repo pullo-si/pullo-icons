@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "snooze",
+    "sleep",
+    "alarm off for now",
+    "later",
+    "remind me later",
+    "nap",
+    "wake up",
+    "zzz"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "alarm",
+    "clock",
+    "timer",
+    "moon",
+    "bell-z"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's alarm without its hands.",
+    "drawing": "A 'z' 48 units square (104 to 152, 112 to 160) takes the hands' place, centred on the face (128, 136): the snooze sign that bell-z also uses. Alternatives: the alarm keeping its hands with a small z badge at the bottom right (like alarm-plus), and a 'Zz' (a large and a small z) in the face.",
+    "fill": "alarm-fill with the z cut out.",
+    "duotone": "The face is tinted, as in alarm-duotone."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "locked time",
+    "time lock",
+    "scheduled lock",
+    "freeze",
+    "locked schedule",
+    "time restriction",
+    "parental control"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/879",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clock",
+    "clock-user",
+    "user-circle-plus",
+    "lock-simple",
+    "file-lock"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's clock with the ring cut as in our clock-plus (and Phosphor's user-circle-plus); the badge sits top right, clear of the hands.",
+    "drawing": "A lock in the top-right corner: body 48 by 32 (176 to 224, 56 to 88), shackle radius 12, file-lock's lock made smaller. The ring stops 32 units from the body, so its right end sits lower than clock-plus's.",
+    "fill": "clock-fill with the badge's shape cut 16 units wider than its stroke (a white copy at width 48), then the badge stroked. A disc round the whole badge would reach the hands.",
+    "bold": "The badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock: at 24 its inside closes up.",
+    "duotone": "The face is tinted, as in clock-plus."
+  }
+}

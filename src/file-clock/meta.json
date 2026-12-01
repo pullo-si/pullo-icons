@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "recent files",
+    "history",
+    "pending document",
+    "timesheet",
+    "log",
+    "scheduled report",
+    "last modified",
+    "deadline"
+  ],
+  "categories": [
+    "office",
+    "editor"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/969",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "file",
+    "file-lock",
+    "file-x",
+    "file-text",
+    "clock",
+    "calendar-blank"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's file, cut round the badge like file-lock: the left side ends at y 124.13 and the bottom at x 147.87, 32 units from the ring.",
+    "drawing": "Calendar-clock's clock (radius 40, hands 18 long) as a badge at the bottom left, where file-lock puts its lock, centred at (88, 184) so the ring lies on the page's left side and bottom.",
+    "bold": "The fold's lines sit 4 units further in (x 148, y 92), as in Phosphor's bold file. The frame is bold (24); the clock badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock: at 24 ring and hands close into a disc with a notch.",
+    "fill": "file-fill with the fold cut out, a white disc (radius 64) behind the badge, then the clock solid with its hands cut out.",
+    "duotone": "The fold is tinted, as in file-duotone."
+  }
+}

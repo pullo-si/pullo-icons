@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "timer off",
+    "stopwatch off",
+    "no timer",
+    "cancel timer",
+    "countdown off",
+    "no time limit"
+  ],
+  "categories": [
+    "system",
+    "office"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "timer",
+    "bell-slash",
+    "eye-slash",
+    "clock-countdown",
+    "alarm"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's timer (ring radius 88 at 128, 136, button 104 to 152 at y 16) with the bell-slash slash. The ring's upper-right half stops 32 units from the slash; the lower-left half runs into it.",
+    "drawing": "The slash passes 5 units from the timer's centre, so timer's hand (up and right) would be cut to a stub; it points down and left instead and runs into the slash, as in our clock-slash.",
+    "fill": "timer-fill cut by a white band 16 units wide on the upper-right side of the slash; the hand is cut out.",
+    "duotone": "The face is tinted and stops at the slash on its upper-right side."
+  }
+}
