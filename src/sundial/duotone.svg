@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g opacity=".2" stroke-linejoin="round">
-    <path d="M64 208V80L176 208Z" fill="currentColor"/>
-    <circle cx="184" cy="72" r="32" fill="currentColor"/>
+    <path d="M224 164C224 130.86 181.02 104 128 104C74.98 104 32 130.86 32 164C32 197.14 74.98 224 128 224C181.02 224 224 197.14 224 164Z" fill="currentColor"/>
+    <path d="M128 164V32L201.54 125.43Z" fill="currentColor"/>
   </g>
 </svg>

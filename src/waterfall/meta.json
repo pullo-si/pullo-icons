@@ -24,8 +24,8 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Two streams that run in from the left and turn over the edge of a rock ledge (concentric turns, radius 40 and 8, so they stay 32 apart), fall straight, and stop 36 above a short pool wave (two humps in waves' curve). The ledge (a step, 32 below and left of the inner stream) says it is a fall and not a bent pipe: without it the two streams read as plumbing at 16 px.",
-    "fill": "The water between the two streams solid; the ledge and the pool as lines.",
-    "duotone": "The water between the streams tinted."
+    "drawing": "Front view: the brink as a line across the top (y 56, x 32 to 224, its ends turning down with radius 16), three streams falling from just below it (x 88, 128, 168, 40 apart; the middle one longest, to y 184, the outer ones to 152) and a pool wave at the bottom (four humps in waves' curve, y 208). The streams stop 32 below the brink and 24 above the wave so the gaps stay open at 16 px.",
+    "fill": "The water leaving the brink is a solid sheet that splits into the three streams; the brink and the pool stay lines.",
+    "duotone": "The curtain between the outer streams is tinted."
   }
 }

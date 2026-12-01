@@ -24,7 +24,7 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "mountains' larger peak on its own and centred: the same slope (rounded top, radius 9.2 at the join), the same ground line (y 200, x 24 to 232) and a snow line 50 below the top, as mountains has. With no sun, the peak is taller (top at 54) to fill the square like its neighbour.",
+    "drawing": "Round-1 alternative B: mountains' larger peak on its own and centred (the same slope, rounded top with radius 9.2, ground line y 200 from 24 to 232), the top taller (54) to fill the square, and the snow line as a zigzag across the slopes (down to 120, up to 104 in the middle), so the cap reads as snow.",
     "fill": "As mountains-fill: the mountain below the snow line solid, the cap above it left open.",
     "duotone": "Below the snow line tinted, as mountains-duotone."
   }

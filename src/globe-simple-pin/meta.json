@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "location",
+    "world map",
+    "global location",
+    "international",
+    "worldwide",
+    "address",
+    "place",
+    "region",
+    "geolocation",
+    "travel"
+  ],
+  "categories": [
+    "maps & travel"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "globe-simple",
+    "globe-simple-x",
+    "map-pin",
+    "map-pin-area"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "globe-pin's pin badge (map-pin at 0.45, head radius 36 centred at 184, 164, with a dot) on Phosphor's globe-simple (ring r 96, meridians of radius 135.2 through x 88 and 168, equator), the pair of globe-pin as globe-simple-x is of globe-x. The ring, the equator and the right meridian stop 32 units from the pin's centerline (16 clear in regular): the ring where globe-pin's does, the equator at x 126, the right meridian at (164.8, 98.8).",
+    "fill": "As globe-simple-x-fill: only the crescent left of the left meridian is solid, the other lines stay lines; the pin solid with a white dot, as globe-pin-fill.",
+    "duotone": "As globe-pin: the disc tinted, stopping 16 units clear of the pin, and the pin tinted."
+  }
+}

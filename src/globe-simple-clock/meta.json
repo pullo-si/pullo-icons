@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "time zone",
+    "timezone",
+    "world clock",
+    "local time",
+    "utc",
+    "gmt",
+    "international",
+    "travel",
+    "global time"
+  ],
+  "categories": [
+    "maps & travel",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "globe-simple",
+    "globe-simple-x",
+    "clock-user",
+    "clock"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's globe-simple (ring r 96, meridians of radius 135.2 through x 88 and 168, equator), cut as in globe-simple-x: the ring ends at (128, 224) and (224, 128), the right meridian at the equator.",
+    "drawing": "A clock badge (radius 36, hands 16 long, as in our user-clock) on globe-simple-x's x, centred at (192, 192). Its pair on the full globe is globe-clock, as Phosphor pairs globe-x and globe-simple-x.",
+    "bold": "The frame is bold (24); the clock badge keeps the regular stroke (16, a nested stroke-width the build keeps), as calendar-clock's clock.",
+    "fill": "As globe-simple-x-fill: only the crescent left of the left meridian is solid (above and below the equator), the other lines stay lines; the clock is a separate solid disc with its hands cut out.",
+    "duotone": "The globe is tinted, without the part under the badge."
+  }
+}

@@ -25,9 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Drawn as Phosphor's globe-hemisphere-east and -west are: the ring (globe's, radius 96) and straight coastlines with rounded joins that run into the ring. The coasts are an orthographic view centred on 15° E, 22° N, enlarged so the land runs off the edge, then simplified: the west coast of Europe and Africa from the top of the ring to the bottom, Africa's east coast and the Horn running out to the right (Arabia and Asia), and the Mediterranean as a closed lake. Every corner keeps 32 units from the ring and from the other coasts (16 clear in regular); the Mediterranean is drawn taller than it is so its counter stays open.",
-    "fill": "As globe-hemisphere-east-fill: the land solid, the sea white, the ring as a line; the Mediterranean is a white hole the size of its centerline.",
+    "drawing": "Round-1 alternative C: the ring (globe's, radius 96) with Europe and Africa as two islands, drawn with straight coasts and rounded joins as Phosphor's hemisphere icons. Africa keeps C's outline at 0.8 of its size (about its southern tip) so Europe gets room above it. Europe is simplified to what reads at 24 px: Iberia as a square block on the left, the Gulf of Lion, Italy as a spike pointing south, the Balkans, the Black Sea coast as a step on the right and Scandinavia as a bump on top. The coasts keep 32 units from Africa's (16 clear in regular) and 25 or more from the ring.",
+    "fill": "Both islands solid, the sea white, the ring as a line, as globe-hemisphere-east-fill.",
     "duotone": "The land tinted, as the hemisphere icons.",
-    "bold": "The Mediterranean is drawn larger (64 by 40 instead of 56 by 32) so its counter stays open at 24; it still keeps 30 units from Iberia's coast."
+    "bold": "Europe's corners near the ring move in by 2 to 4 units and Africa's southern tip up by 3 so the ring keeps a gap at 24; Europe closes up into a solid shape, which still reads by its outline."
   }
 }

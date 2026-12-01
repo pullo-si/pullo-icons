@@ -30,7 +30,7 @@
   "notes": {
     "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
     "drawing": "Phosphor's map-pin with its ring replaced by calendar-heart's heart (two lobes on a straight line, sides curving into the point), lobes radius 20 instead of 24 to fit the pin, its box (88 to 168, 76 to 140) 4 units below the pin centre (128, 104), as the heart carries its weight in the lobes.",
-    "bold": "The heart is solid and a unit smaller (lobes 19): at 24 its counter closes to a slit.",
+    "bold": "The pin is bold (24); the heart stays an outline, as in calendar-heart-bold, at the regular drawing's size with a nested stroke-width of 20 (kept by the build) so its inside stays open.",
     "fill": "calendar-heart-fill: solid pin, the heart a solid white hole 4 units outside the centerline.",
     "duotone": "The whole pin tinted, as map-pin-plus-duotone."
   }

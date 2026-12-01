@@ -19,14 +19,14 @@
   "neighbours": [
     "mountains",
     "fire",
-    "cloud",
-    "tree-evergreen"
+    "tree-evergreen",
+    "cloud"
   ],
   "frame": null,
   "notes": {
-    "drawing": "A cone on mountains' ground line (y 200), slopes at mountains' angle, cut flat at the top with an open crater (a shallow notch, 16 deep), and three wisps of smoke above it, 32 apart as Phosphor's coffee steam: a long one in the middle (a double S, up to y 24) and two short ones, with a small swing (5 units) so they stay apart at 16 px. They start 32 above the rim. Fuller S-curves were tried: at 16 px the three ran together into one dark patch.",
-    "fill": "As mountains-fill: the cone solid, the ground line and smoke as lines.",
-    "duotone": "The cone tinted, as mountains-duotone.",
-    "bold": "The side wisps move out to x 88 and 168 (40 from the middle one): at 24 the gaps of 32 closed up."
+    "drawing": "Following the maintainer's reference: a cone (base 40 to 216 on y 200, a flat top from 104 to 152 at y 104), a lava line across it 32 below the top with two round drips (radius 14), and an eruption above the crater: a spout up the middle (y 84 to 36) and a splash arcing out and down on each side (radius 40). The reference's separate drops are drawn as two arcs; single drops closed up at 16 px.",
+    "fill": "As the reference: the cone solid with the lava line cut out across it (the cut runs past both slopes, so the cap is a separate solid piece), the spout and the splashes as lines.",
+    "duotone": "The cone tinted.",
+    "bold": "The lava line keeps the regular stroke (16, a nested stroke-width the build keeps) so the drips stay open; the spout starts 4 lower and the splashes move out by 4 so the gaps stay open at 24."
   }
 }

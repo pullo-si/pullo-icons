@@ -17,15 +17,14 @@
   "addedIn": "0.4.0",
   "neighbours": [
     "sun-horizon",
-    "mountains",
-    "hourglass",
     "clock",
-    "sun"
+    "compass",
+    "hourglass"
   ],
   "frame": null,
   "notes": {
-    "drawing": "The gnomon in side view: a right triangle (64 to 176, 80 to 208) standing on the dial line, with the sun at the top right (radius 32 at 184, 72) on the side its slope faces. Few strokes, like sun-horizon. Alternatives: a garden sundial on a pedestal (plate, gnomon, column, base) and the dial seen as a half disc with hour marks and gnomon.",
-    "fill": "The gnomon and the sun solid, the dial line stroked.",
-    "duotone": "The gnomon and the sun are tinted."
+    "drawing": "Following the maintainer's reference: the dial seen at an angle, an ellipse (rx 96, ry 60, centre 128, 164, drawn with cubic quarter-arcs), with five hour ticks 20 long pointing to the centre (left, front-left, front, front-right, right), and a triangular gnomon standing up from the centre: a vertical edge to y 32, the slope down to the rim at 40° on the right, the base back to the centre. The rim behind the gnomon is hidden; the far rim meets the gnomon's vertical edge. The reference has eight ticks; five stay apart at 16 px.",
+    "fill": "As the reference: the dial solid with the ticks cut in from its edge as short notches, the gnomon solid and separated from the dial by a white gap (a white outline 40 wide behind it, 12 clear).",
+    "duotone": "The dial and the gnomon are tinted."
   }
 }

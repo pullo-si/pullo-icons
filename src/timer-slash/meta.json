@@ -23,8 +23,8 @@
   "frame": null,
   "notes": {
     "frame": "Phosphor's timer (ring radius 88 at 128, 136, button 104 to 152 at y 16) with the bell-slash slash. The ring's upper-right half stops 32 units from the slash; the lower-left half runs into it.",
-    "drawing": "The slash passes 5 units from the timer's centre, so timer's hand (up and right) would be cut to a stub; it points down and left instead and runs into the slash, as in our clock-slash.",
-    "fill": "timer-fill cut by a white band 16 units wide on the upper-right side of the slash; the hand is cut out.",
+    "drawing": "The hand points up and right as timer's does (from the centre towards 168, 96). The slash passes 5 units from the centre, so the hand is its upper-right piece: it starts 32 units from the slash (154.5, 109.5) and keeps timer's tip, a short hand that still points where timer's does.",
+    "fill": "timer-fill cut by a white band 16 units wide on the upper-right side of the slash; the hand is cut out from 40 units off the slash to timer's tip, so a sliver of solid stays between the band and the hand's round end.",
     "duotone": "The face is tinted and stops at the slash on its upper-right side."
   }
 }

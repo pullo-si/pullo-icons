@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g opacity=".2" stroke-linejoin="round">
-    <path d="M44 200L96 104L112 120H144L160 104L212 200Z" fill="currentColor"/>
+    <path d="M40 200L104 104H152L216 200Z" fill="currentColor"/>
   </g>
 </svg>
