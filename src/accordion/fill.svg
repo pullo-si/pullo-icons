@@ -1,11 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <path d="M32 48H64V208H32Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M192 48H224V208H192Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M64 56L96 72L128 56L160 72L192 56" fill="none" stroke="currentColor"/>
-    <path d="M64 200L96 184L128 200L160 184L192 200" fill="none" stroke="currentColor"/>
-    <path d="M96 72V184" fill="none" stroke="currentColor"/>
-    <path d="M128 56V200" fill="none" stroke="currentColor"/>
-    <path d="M160 72V184" fill="none" stroke="currentColor"/>
+    <path d="M31.38 83.67L75.49 77.47L90.99 187.75L46.87 193.95Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M180.51 77.47L224.62 83.67L209.13 193.95L165.01 187.75Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M35.26 111.24L46.28 109.69" fill="none" stroke="#fff"/>
+    <path d="M39.13 138.81L50.16 137.26" fill="none" stroke="#fff"/>
+    <path d="M43 166.38L54.03 164.83" fill="none" stroke="#fff"/>
+    <circle cx="197.4" cy="117.33" r="2" fill="#fff" stroke="#fff"/>
+    <path d="M197.4 117.33h0" fill="none" stroke="#fff"/>
+    <circle cx="192.24" cy="154.1" r="2" fill="#fff" stroke="#fff"/>
+    <path d="M192.24 154.1h0" fill="none" stroke="#fff"/>
+    <path d="M31.38 83.67L75.49 77.47L90.99 187.75L46.87 193.95Z" fill="none" stroke="currentColor"/>
+    <path d="M180.51 77.47L224.62 83.67L209.13 193.95L165.01 187.75Z" fill="none" stroke="currentColor"/>
+    <path d="M75.49 77.47A23.7 23.7 0 0 1 110.5 67.83A22.85 22.85 0 0 1 145.5 67.83A23.7 23.7 0 0 1 180.51 77.47" fill="none" stroke="currentColor"/>
+    <path d="M90.99 187.75A95.97 95.97 0 0 0 165.01 187.75" fill="none" stroke="currentColor"/>
+    <path d="M110.5 67.83L115.67 194.38" fill="none" stroke="currentColor"/>
+    <path d="M145.5 67.83L140.33 194.38" fill="none" stroke="currentColor"/>
   </g>
 </svg>

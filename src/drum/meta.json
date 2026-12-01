@@ -26,9 +26,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a snare drum seen from a little above. The drumhead is a flattened circle made of two circular arcs (sag 24 over 176), the shell drops 68 to a matching bottom arc, and the lacing is one W from corner to corner. Two sticks rest crossed above the head, ending 32 units over it.",
-    "fill": "The drumhead is solid, the shell and lacing stay lines, as Phosphor's cylinder-fill keeps its body as an outline.",
-    "duotone": "The drumhead is tinted.",
-    "bold": "No override: the W's gaps narrow to about 12 units at the shell's corners, still open at 16 px."
+    "drawing": "Round 2, after the maintainer's reference: a snare in slight perspective. The head is a flattened circle (two arcs, sag 36 over 160), the shell drops 76 to a matching bottom arc, and the tension cords are one W from the head's corners down to the bottom rim and up to the head's front. Two sticks come in from the upper corners at 45 degrees and rest their tips (dots) on the head without crossing.",
+    "fill": "The shell is solid with the W cut out in white; then the head, shell outline and sticks are painted again as lines so the cut ends cleanly at the rims. The head stays open so the stick tips show.",
+    "duotone": "The shell is tinted, as in the reference.",
+    "dots": "Each tip is a radius-4 disc plus a zero-length line, so no stroke weight renders it with a hole.",
+    "bold": "No override: the W's corner wedges close in bold, the two middle triangles stay open."
   }
 }

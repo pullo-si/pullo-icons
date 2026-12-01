@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <path d="M79.8 215.8L215.8 79.8A28 28 0 0 0 176.2 40.2L40.2 176.2A28 28 0 0 0 79.8 215.8Z" fill="currentColor" stroke="currentColor"/>
-    <circle cx="76.32" cy="179.68" r="4" fill="#fff" stroke="#fff"/>
-    <circle cx="108.96" cy="147.04" r="4" fill="#fff" stroke="#fff"/>
-    <circle cx="141.6" cy="114.4" r="4" fill="#fff" stroke="#fff"/>
-    <circle cx="179.68" cy="76.32" r="4" fill="#fff" stroke="#fff"/>
+    <path d="M160.28 59.77L175.84 44.22A16 16 0 0 1 198.47 44.22L209.78 55.53A16 16 0 0 1 209.78 78.16L194.23 93.72L198.47 97.96A20 20 0 0 1 178.67 117.76L174.43 113.51L100.89 187.05C90.99 196.95 88.16 208.27 85.33 219.58L34.42 168.67C45.73 165.84 57.05 163.01 66.95 153.11L140.49 79.57L136.24 75.33A20 20 0 0 1 156.04 55.53Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M189.98 61.19L192.81 64.02" fill="none" stroke="#fff"/>
+    <circle cx="141.9" cy="112.1" r="3" fill="#fff" stroke="#fff"/>
+    <path d="M141.9 112.1h0" fill="none" stroke="#fff"/>
+    <circle cx="120.69" cy="133.31" r="3" fill="#fff" stroke="#fff"/>
+    <path d="M120.69 133.31h0" fill="none" stroke="#fff"/>
+    <circle cx="99.47" cy="154.53" r="3" fill="#fff" stroke="#fff"/>
+    <path d="M99.47 154.53h0" fill="none" stroke="#fff"/>
   </g>
 </svg>

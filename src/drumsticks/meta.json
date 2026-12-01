@@ -26,7 +26,7 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: two sticks crossed in an X, butts at the bottom, each with a round bead (a radius-12 disc, 16 beyond the stick's end) at the upper tip. The beads keep it from reading as Phosphor's x.",
+    "drawing": "Two sticks crossed in an X, butts at the bottom. The tips are small olive shapes (a lens of two radius-22.1 arcs, 28 long and 10 wide, filled) instead of round beads. The stick from lower left to upper right passes over the other: the other stick is broken 32 units either side of the crossing's centreline (16 clear at regular, 8 in bold).",
     "fill": "The same as the line weights: the sticks have no closed area.",
     "duotone": "No tint: nothing closed to tint, as with a plain line icon."
   }

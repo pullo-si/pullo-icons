@@ -25,8 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a violin pointing up to the left as it is held, with upper bout, C-bout waist and lower bout, a single-line neck and the scroll as a disc, and the bow as a straight line rising to the right across the body. Drawn the other way round, the bow ran along the slash's diagonal and read as a crossed-out guitar.",
-    "fill": "The body is solid and lies over the bow: a white band 12 units wide around the body breaks the bow, so the violin stays whole.",
-    "duotone": "The body is tinted."
+    "drawing": "Round 2, promoted alternative C: an upright violin (upper bout, C-bout corners, lower bout; 92 wide, 124 tall), a single-line neck and the scroll as a small ring, two f-holes as short lines, and the bow standing beside it. The bow's tip is a short hatchet stroke turning back down towards the violin, and its frog is a small solid block near the bottom.",
+    "fill": "The body is solid with the f-holes cut in white; scroll filled; neck and bow stay lines.",
+    "duotone": "The body is tinted.",
+    "bold": "The f-holes move 1 unit further apart (32 instead of 30) to keep 8 units between them."
   }
 }

@@ -1,9 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <path d="M48 104A16 16 0 0 1 80 104V216A16 16 0 0 1 48 216Z"/>
-    <path d="M112 120A16 16 0 0 1 144 120V200A16 16 0 0 1 112 200Z"/>
-    <path d="M176 136A16 16 0 0 1 208 136V184A16 16 0 0 1 176 184Z"/>
-    <path d="M196 68L228 36"/>
-    <circle cx="184" cy="80" r="8" fill="currentColor"/>
+    <path d="M32 32H80V156H32Z"/>
+    <path d="M56 56h0"/>
+    <path d="M56 132h0"/>
+    <path d="M80 40H128V148H80Z"/>
+    <path d="M104 64h0"/>
+    <path d="M104 124h0"/>
+    <path d="M128 48H176V140H128Z"/>
+    <path d="M152 72h0"/>
+    <path d="M152 116h0"/>
+    <path d="M176 56H224V132H176Z"/>
+    <path d="M200 80h0"/>
+    <path d="M200 108h0"/>
+    <path d="M36 216L196 184"/>
+    <circle cx="211.69" cy="180.86" r="4" fill="currentColor"/>
+    <path d="M211.69 180.86h0"/>
+    <path d="M36 184L196 216"/>
+    <circle cx="211.69" cy="219.14" r="4" fill="currentColor"/>
+    <path d="M211.69 219.14h0"/>
   </g>
 </svg>

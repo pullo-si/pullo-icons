@@ -23,9 +23,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: an accordion from the front. Two narrow end boards and the bellows between them, zigzag along the top and bottom with three vertical folds at the corners. No keys or buttons: they closed up inside the boards at 16 px.",
-    "fill": "The end boards are solid; the bellows stay lines.",
+    "drawing": "Round 2, after the maintainer's reference: two end boards tilted 8 degrees outwards at the top, the left one with three keys (short lines from its outer edge), the right one with two buttons (dots). The bellows fan between them: a scalloped top of three arcs rising to the middle, a shallow bottom arc, and two folds.",
+    "fill": "The end boards are solid with the keys and buttons cut in white, then the outlines painted again so the cuts don't notch the edges; the bellows stay lines.",
     "duotone": "The bellows are tinted.",
-    "bold": "No override: the folds keep 8 units between them, like ph:piano-keys-bold."
+    "dots": "The buttons are radius-2 discs plus zero-length lines.",
+    "bold": "Two scallops and one fold instead of three and two, and the buttons are discs of radius 8 without a stroke."
   }
 }

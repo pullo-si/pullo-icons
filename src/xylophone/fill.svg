@@ -1,9 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <path d="M48 104A16 16 0 0 1 80 104V216A16 16 0 0 1 48 216Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M112 120A16 16 0 0 1 144 120V200A16 16 0 0 1 112 200Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M176 136A16 16 0 0 1 208 136V184A16 16 0 0 1 176 184Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M196 68L228 36" fill="none" stroke="currentColor"/>
-    <circle cx="184" cy="80" r="8" fill="currentColor" stroke="currentColor"/>
+    <path d="M32 24H62A8 8 0 0 1 70 32V156A8 8 0 0 1 62 164H32A8 8 0 0 1 24 156V32A8 8 0 0 1 32 24Z" fill="currentColor" stroke="none"/>
+    <path d="M86 32H116A8 8 0 0 1 124 40V148A8 8 0 0 1 116 156H86A8 8 0 0 1 78 148V40A8 8 0 0 1 86 32Z" fill="currentColor" stroke="none"/>
+    <path d="M140 40H170A8 8 0 0 1 178 48V140A8 8 0 0 1 170 148H140A8 8 0 0 1 132 140V48A8 8 0 0 1 140 40Z" fill="currentColor" stroke="none"/>
+    <path d="M194 48H224A8 8 0 0 1 232 56V132A8 8 0 0 1 224 140H194A8 8 0 0 1 186 132V56A8 8 0 0 1 194 48Z" fill="currentColor" stroke="none"/>
+    <path d="M47 56h0" fill="none" stroke="#fff"/>
+    <path d="M47 132h0" fill="none" stroke="#fff"/>
+    <path d="M101 64h0" fill="none" stroke="#fff"/>
+    <path d="M101 124h0" fill="none" stroke="#fff"/>
+    <path d="M155 72h0" fill="none" stroke="#fff"/>
+    <path d="M155 116h0" fill="none" stroke="#fff"/>
+    <path d="M209 80h0" fill="none" stroke="#fff"/>
+    <path d="M209 108h0" fill="none" stroke="#fff"/>
+    <path d="M36 216L196 184" fill="none" stroke="currentColor"/>
+    <circle cx="211.69" cy="180.86" r="4" fill="currentColor" stroke="currentColor"/>
+    <path d="M211.69 180.86h0" fill="none" stroke="currentColor"/>
+    <path d="M36 184L196 216" fill="none" stroke="currentColor"/>
+    <circle cx="211.69" cy="219.14" r="4" fill="currentColor" stroke="currentColor"/>
+    <path d="M211.69 219.14h0" fill="none" stroke="currentColor"/>
   </g>
 </svg>

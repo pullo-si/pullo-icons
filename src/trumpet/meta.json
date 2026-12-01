@@ -25,8 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a trumpet from the side, bell to the right. Mouthpiece, a straight leadpipe, three valve stems on top, the tuning loop below, and a flared bell closed by its rim. Wide and low like Phosphor's megaphone.",
+    "drawing": "Direction A: a trumpet from the side, bell to the right. Mouthpiece, a straight leadpipe, valve stems on top, the tuning loop below, and a flared bell closed by its rim. Round 2: the three valve stems are 26 apart instead of 32 (10 clear at regular).",
     "fill": "The bell is solid; the tubing and valves stay lines.",
-    "duotone": "The bell is tinted."
+    "duotone": "The bell is tinted.",
+    "bold": "Two valve stems 32 apart instead of three, so they don't close up into a block."
   }
 }

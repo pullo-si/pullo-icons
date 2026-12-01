@@ -24,9 +24,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: the J of the body as one line (neck curving up to the left to the mouthpiece, straight body, U-bend), a flared bell drawn as a closed trapezoid, and three key dots between the body and the bell. An outlined tube (alternative B) read as a U at 16 px.",
-    "fill": "The bell is solid; the body stays a line, the keys are dots.",
-    "duotone": "The bell is tinted.",
-    "bold": "The keys are discs of radius 14 without a stroke, 6 units further right, to keep 8 units from the body and the bell (a stroked radius-2 circle renders with a hole)."
+    "drawing": "Round 2, new direction: the saxophone tilted 32 degrees like the emoji, the body drawn as a closed conical tube (narrow at the neck, 32 wide at the bend, inner U radius 16.6) that flares into a bell opening up and to the right, with a single-line crook and mouthpiece curling up to the left. The earlier upright J shapes read as a U at 16 px.",
+    "fill": "The whole tube is solid; the crook stays a line.",
+    "duotone": "The tube is tinted.",
+    "bold": "No override: the narrow upper part of the tube closes, the bend and the bell stay open."
   }
 }

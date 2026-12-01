@@ -23,9 +23,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a tambourine seen from a little above, so it is not a ring: the skin as a flattened circle (sag 40 over 192) and a shallow frame below it with three jingles. Shallower than drum, with no lacing or sticks.",
-    "fill": "The skin is solid; the frame stays a line with the jingles as dots.",
+    "drawing": "Round 2, after the maintainer's reference: a round frame seen from the front (radius 80), the skin's edge as an inner circle (radius 52) flattened by a chord at the lower right where the frame becomes the grip, one rung across the grip, and three half-disc jingles (radius 24) on the outer rim at the upper left. The reference's ladder of slots and five jingles closed up at 16 px.",
+    "fill": "The frame is a solid disc with the skin's edge and the rung cut in white (the rung stops 14 short of the rim); the jingles are solid.",
     "duotone": "The skin is tinted.",
-    "bold": "The frame is 8 deeper and the jingles are discs of radius 13 without a stroke, so they stay inside the frame."
+    "bold": "The skin's circle shrinks to radius 48 and its chord moves to 32, so the frame band stays open."
   }
 }

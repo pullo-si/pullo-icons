@@ -24,8 +24,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: three bars as rounded pills of falling height, with a mallet over the shortest bar. Four bars did not fit with 16-unit gaps.",
-    "fill": "The bars are solid; the mallet stick stays a line with a solid head.",
-    "duotone": "The bars are tinted."
+    "drawing": "Round 2, after the maintainer's reference: four bars side by side sharing their walls, each 8 shorter at top and bottom than the one before (124 down to 76 tall), each with two nail dots, and two mallets crossing below with their heads on the right. Five bars did not stay open at 16 px.",
+    "fill": "Each bar a separate solid rounded rectangle (8 apart, the same width) with the nail dots cut in white: with shared walls a white cut leaves slivers at the steps. Mallets as in the line weights.",
+    "duotone": "The bars are tinted.",
+    "dots": "Nail dots are zero-length lines; the mallet heads radius-4 discs plus zero-length lines.",
+    "bold": "Three bars (64 wide, 120 down to 80 tall) instead of four, so their dots keep clear of the walls."
   }
 }

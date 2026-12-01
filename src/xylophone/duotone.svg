@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <path d="M48 104A16 16 0 0 1 80 104V216A16 16 0 0 1 48 216Z" fill="currentColor" opacity=".2"/>
-  <path d="M112 120A16 16 0 0 1 144 120V200A16 16 0 0 1 112 200Z" fill="currentColor" opacity=".2"/>
-  <path d="M176 136A16 16 0 0 1 208 136V184A16 16 0 0 1 176 184Z" fill="currentColor" opacity=".2"/>
+  <path d="M32 32H80V156H32Z" fill="currentColor" opacity=".2"/>
+  <path d="M80 40H128V148H80Z" fill="currentColor" opacity=".2"/>
+  <path d="M128 48H176V140H128Z" fill="currentColor" opacity=".2"/>
+  <path d="M176 56H224V132H176Z" fill="currentColor" opacity=".2"/>
 </svg>

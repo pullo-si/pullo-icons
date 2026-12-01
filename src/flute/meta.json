@@ -7,7 +7,9 @@
     "classical",
     "pipe",
     "music",
-    "instrument"
+    "instrument",
+    "recorder",
+    "fipple"
   ],
   "categories": [
     "media",
@@ -24,9 +26,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A: a transverse flute on the rising diagonal, a capsule 56 wide, with the embouchure hole and three tone holes as dots on its axis.",
-    "fill": "The tube is solid with the holes cut as white dots.",
-    "duotone": "The tube is tinted.",
-    "bold": "The tube widens to 64 and the holes are discs of radius 13 without a stroke, so 6 units stay between them and the wall."
+    "drawing": "Round 2, after the maintainer's reference: a recorder on the rising diagonal, head to the upper right. Mouthpiece with a rounded top and a short window slot, a wider joint band with convex sides, a straight body (48 wide) with three finger holes, and a flared foot. Upright, the same drawing read as a tower.",
+    "fill": "The whole outline is solid with the window and holes cut in white.",
+    "duotone": "The whole outline is tinted.",
+    "dots": "The holes are radius-3 discs plus zero-length lines, so no stroke weight renders them with a hole.",
+    "bold": "The tube widens to 56, the band to 68 and the foot to 80, and the holes and window are discs (radius 9 and 7) without a stroke, so they stay open."
   }
 }
