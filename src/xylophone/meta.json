@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "xylophone",
+    "glockenspiel",
+    "marimba",
+    "vibraphone",
+    "mallet",
+    "percussion",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "vinyl-record"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: three bars as rounded pills of falling height, with a mallet over the shortest bar. Four bars did not fit with 16-unit gaps.",
+    "fill": "The bars are solid; the mallet stick stays a line with a solid head.",
+    "duotone": "The bars are tinted."
+  }
+}

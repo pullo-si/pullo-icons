@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "harp",
+    "strings",
+    "orchestra",
+    "classical",
+    "celtic",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "vinyl-record"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a concert harp from the side. Straight pillar on the left, the neck as an S-curve across the top, the soundbox as a straight diagonal back down to the foot, a short base, and three strings that run from the neck to the soundbox.",
+    "fill": "The frame's triangle is solid with the three strings cut as white slots that stop 16 short of the frame (round ends inside the solid).",
+    "duotone": "The triangle inside the frame is tinted.",
+    "strings": "The strings end half a unit past the neck and the soundbox centrelines: ending exactly on them made the build's merge fill the whole regular weight."
+  }
+}

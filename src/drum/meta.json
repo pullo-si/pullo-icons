@@ -1,0 +1,34 @@
+{
+  "tags": [
+    "drum",
+    "snare",
+    "drums",
+    "percussion",
+    "drumsticks",
+    "beat",
+    "rhythm",
+    "band",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "metronome",
+    "piano-keys",
+    "music-notes",
+    "vinyl-record"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a snare drum seen from a little above. The drumhead is a flattened circle made of two circular arcs (sag 24 over 176), the shell drops 68 to a matching bottom arc, and the lacing is one W from corner to corner. Two sticks rest crossed above the head, ending 32 units over it.",
+    "fill": "The drumhead is solid, the shell and lacing stay lines, as Phosphor's cylinder-fill keeps its body as an outline.",
+    "duotone": "The drumhead is tinted.",
+    "bold": "No override: the W's gaps narrow to about 12 units at the shell's corners, still open at 16 px."
+  }
+}

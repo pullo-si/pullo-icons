@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "electric guitar",
+    "guitar",
+    "rock",
+    "band",
+    "amplifier",
+    "solid body",
+    "strings",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "microphone-stage"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a solid body with two horns (the upper one longer), on the same 45-degree diagonal as ph:guitar so the two sit together. A single-line neck, longer than the acoustic's, ends in a small pointed headstock. Two pickups lie across the body. At 16 px it reads apart from ph:guitar: no sound hole, no wide neck with frets, horned outline.",
+    "fill": "Body and headstock solid, the pickups cut out in white; the neck stays a line.",
+    "duotone": "The body is tinted.",
+    "bold": "The pickups shrink from 44 to 28 units long so they keep clear of the body's edge."
+  }
+}

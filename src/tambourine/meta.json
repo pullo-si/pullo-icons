@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "tambourine",
+    "jingles",
+    "percussion",
+    "timbrel",
+    "folk",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "metronome",
+    "music-notes",
+    "vinyl-record",
+    "headphones"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a tambourine seen from a little above, so it is not a ring: the skin as a flattened circle (sag 40 over 192) and a shallow frame below it with three jingles. Shallower than drum, with no lacing or sticks.",
+    "fill": "The skin is solid; the frame stays a line with the jingles as dots.",
+    "duotone": "The skin is tinted.",
+    "bold": "The frame is 8 deeper and the jingles are discs of radius 13 without a stroke, so they stay inside the frame."
+  }
+}

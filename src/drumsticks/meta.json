@@ -1,0 +1,33 @@
+{
+  "tags": [
+    "drumsticks",
+    "sticks",
+    "drum",
+    "drummer",
+    "percussion",
+    "beat",
+    "rhythm",
+    "band",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "metronome",
+    "music-notes",
+    "microphone-stage",
+    "headphones"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: two sticks crossed in an X, butts at the bottom, each with a round bead (a radius-12 disc, 16 beyond the stick's end) at the upper tip. The beads keep it from reading as Phosphor's x.",
+    "fill": "The same as the line weights: the sticks have no closed area.",
+    "duotone": "No tint: nothing closed to tint, as with a plain line icon."
+  }
+}

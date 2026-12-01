@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "trumpet",
+    "horn",
+    "brass",
+    "bugle",
+    "fanfare",
+    "jazz",
+    "announcement",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/782",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "megaphone",
+    "music-notes"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a trumpet from the side, bell to the right. Mouthpiece, a straight leadpipe, three valve stems on top, the tuning loop below, and a flared bell closed by its rim. Wide and low like Phosphor's megaphone.",
+    "fill": "The bell is solid; the tubing and valves stay lines.",
+    "duotone": "The bell is tinted."
+  }
+}

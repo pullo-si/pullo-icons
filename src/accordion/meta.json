@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "accordion",
+    "squeezebox",
+    "bellows",
+    "folk",
+    "polka",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "vinyl-record"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: an accordion from the front. Two narrow end boards and the bellows between them, zigzag along the top and bottom with three vertical folds at the corners. No keys or buttons: they closed up inside the boards at 16 px.",
+    "fill": "The end boards are solid; the bellows stay lines.",
+    "duotone": "The bellows are tinted.",
+    "bold": "No override: the folds keep 8 units between them, like ph:piano-keys-bold."
+  }
+}

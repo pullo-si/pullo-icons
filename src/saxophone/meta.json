@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "saxophone",
+    "sax",
+    "jazz",
+    "woodwind",
+    "brass",
+    "blues",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "microphone-stage"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: the J of the body as one line (neck curving up to the left to the mouthpiece, straight body, U-bend), a flared bell drawn as a closed trapezoid, and three key dots between the body and the bell. An outlined tube (alternative B) read as a U at 16 px.",
+    "fill": "The bell is solid; the body stays a line, the keys are dots.",
+    "duotone": "The bell is tinted.",
+    "bold": "The keys are discs of radius 14 without a stroke, 6 units further right, to keep 8 units from the body and the bell (a stroked radius-2 circle renders with a hole)."
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
+    <path d="M32 112A135.2 135.2 0 0 1 224 112A135.2 135.2 0 0 1 32 112Z"/>
+    <path d="M32 112V160A135.2 135.2 0 0 0 224 160V112"/>
+    <circle cx="76" cy="165.6" r="4" fill="currentColor"/>
+    <circle cx="128" cy="176" r="4" fill="currentColor"/>
+    <circle cx="180" cy="165.6" r="4" fill="currentColor"/>
+  </g>
+</svg>

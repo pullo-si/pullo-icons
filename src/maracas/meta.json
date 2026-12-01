@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "maracas",
+    "shaker",
+    "rattle",
+    "percussion",
+    "latin",
+    "fiesta",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "metronome",
+    "music-notes",
+    "microphone-stage",
+    "headphones"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: two maracas side by side, heads up and tilted 10 degrees apart, the handles leaning towards each other without touching. Egg-shaped heads with a curved band; without the band they read as spoons, crossed they read as rackets.",
+    "fill": "Heads solid with a short white band that ends inside the head; handles stay lines.",
+    "duotone": "The heads are tinted.",
+    "bold": "The band moves 9 units up so the part of the head under it stays open; with the band ends on the outline the build merged it wrongly."
+  }
+}

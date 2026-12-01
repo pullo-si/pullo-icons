@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "flute",
+    "woodwind",
+    "piccolo",
+    "orchestra",
+    "classical",
+    "pipe",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "microphone-stage"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a transverse flute on the rising diagonal, a capsule 56 wide, with the embouchure hole and three tone holes as dots on its axis.",
+    "fill": "The tube is solid with the holes cut as white dots.",
+    "duotone": "The tube is tinted.",
+    "bold": "The tube widens to 64 and the holes are discs of radius 13 without a stroke, so 6 units stay between them and the wall."
+  }
+}

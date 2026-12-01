@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "violin",
+    "fiddle",
+    "viola",
+    "bow",
+    "strings",
+    "orchestra",
+    "classical",
+    "music",
+    "instrument"
+  ],
+  "categories": [
+    "media",
+    "objects"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/739",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "guitar",
+    "piano-keys",
+    "metronome",
+    "music-notes",
+    "microphone-stage"
+  ],
+  "frame": null,
+  "notes": {
+    "drawing": "Direction A: a violin pointing up to the left as it is held, with upper bout, C-bout waist and lower bout, a single-line neck and the scroll as a disc, and the bow as a straight line rising to the right across the body. Drawn the other way round, the bow ran along the slash's diagonal and read as a crossed-out guitar.",
+    "fill": "The body is solid and lies over the bow: a white band 12 units wide around the body breaks the bow, so the violin stays whole.",
+    "duotone": "The body is tinted."
+  }
+}
