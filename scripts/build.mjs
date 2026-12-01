@@ -76,9 +76,12 @@ for (const name of names()) {
     const body = tags.length > 1 ? `<g fill="currentColor">${tags.join("")}</g>` : tags[0].replace("<path", '<path fill="currentColor"');
     icons[name + suffix(w)] = m.deprecated ? { body, hidden: true } : { body };
   }
-  for (const c of m.categories) {
+  // Iconify lists categories per icon name, weights included (as Solar's set does), and
+  // each icon in one category: the first in meta.json. Deprecated icons stay out.
+  if (!m.deprecated) {
+    const c = m.categories[0];
     const title = c[0].toUpperCase() + c.slice(1);
-    (categories[title] ??= []).push(name);
+    (categories[title] ??= []).push(...WEIGHTS.map((w) => name + suffix(w)));
   }
 }
 
