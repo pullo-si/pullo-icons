@@ -129,6 +129,81 @@ Phosphor (names only; nothing drawn after them). The full list and runners-up ar
 | `shopping-cart-plus` | #354 | done |
 | `chart-area` | #878 | done | A; a filled-area variant waits for a pick |
 
+## Batch 8: UI completions (0.4.0)
+
+An existing Phosphor icon plus a mark: finished directly, without directions.
+
+| Icon | Request | Status |
+|---|---|---|
+| `folder-x`, `folder-arrow-down` | none | in progress |
+| `file-warning`, `file-user`, `file-pencil` | none | in progress |
+| `bookmark-simple-minus`, `bookmark-simple-x` | none | in progress |
+| `shield-question` | none | in progress |
+| `user-magnifying-glass`, `user-pencil` | none | in progress |
+| `copy-plus`, `clipboard-plus`, `clipboard-x` | none | in progress |
+| `envelope-plus`, `bell-plus` | none | in progress |
+| `arrows-clockwise-slash`, `heart-slash`, `x-octagon` | none | in progress |
+| `database-plus`, `database-x`, `database-check` | none | in progress |
+| `funnel-plus` | #557 | in progress |
+
+## Batch 9: time and clocks (0.4.0)
+
+| Icon | Request | Status |
+|---|---|---|
+| `clock-check`, `clock-x`, `clock-pause`, `clock-slash`, `clock-warning`, `clock-pencil` | none | in progress |
+| `clock-lock` | #879 | in progress |
+| `file-clock` | #969 | in progress |
+| `folder-simple-clock` | #966 | in progress |
+| `user-clock` | none | in progress |
+| `alarm-plus`, `alarm-check`, `alarm-slash`, `alarm-snooze` | none | in progress |
+| `timer-slash`, `hourglass-slash` | none | in progress |
+| `globe-clock`, `sundial` | none | in progress |
+
+## Batch 10: maps and geography (0.4.0)
+
+| Icon | Request | Status |
+|---|---|---|
+| `map-pin-x` | #406 (backlog has map-pin-slash) | in progress |
+| `map-pin-check`, `map-pin-star`, `map-pin-heart`, `map-pin-user` | none | in progress |
+| `globe-pin` | none | in progress |
+| `globe-europe` | #830 | in progress |
+| `route` | #1046 | in progress |
+| `flag-slash` | none | in progress |
+| `volcano` | #1119 | in progress |
+| `mountain`, `waterfall` | none | in progress |
+
+## Batch 11: music and instruments (0.4.0)
+
+Answers #739 (instrument icons) and #782 (trumpet). Ukulele and banjo left out: too close
+to `guitar` at 16 px.
+
+| Icon | Request | Status |
+|---|---|---|
+| `drum`, `drumsticks` | #739 | in progress |
+| `guitar-electric`, `violin`, `harp` | #739 | in progress |
+| `trumpet` | #782, #739 | in progress |
+| `saxophone`, `flute`, `accordion` | #739 | in progress |
+| `xylophone`, `tambourine`, `maracas` | #739 | in progress |
+
+## Batch 12: one-offs (0.4.0)
+
+| Icon | Request | Status |
+|---|---|---|
+| `turtle` option B | #276 | in progress: a more detailed turtle (plated shell, head with eye, legs) beside the current one |
+| `sun-moon`, `trash-arrow-up`, `replace`, `regex`, `spell-check`, `chart-gantt` | none | in progress |
+| `router` | #572 | in progress |
+| `section-sign` | #779 | in progress |
+| `line-width` | #694 | in progress |
+| `money-bag` | #605 | in progress |
+| `gift-card` | #899 | in progress |
+| `package-open` | #506 | in progress |
+| `coffee-cup-takeaway` | #873 | in progress |
+
+## Later
+
+`file-webp` (#500), `file-yaml`, `file-sh`, `vending-machine`, `milk-bottle`, `tomato`,
+`fish-hook`, `spider`, `wolf`.
+
 ## Parked: Phosphor said theirs is coming
 
 Lower priority; ours would be deprecated when theirs ships (as with `clipboard-check`).
