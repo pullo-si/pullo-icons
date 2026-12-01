@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "new email",
+    "compose",
+    "new message",
+    "add contact",
+    "write mail",
+    "inbox"
+  ],
+  "categories": [
+    "communications"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "envelope",
+    "envelope-simple",
+    "user-circle-plus",
+    "calendar-plus",
+    "phone-plus"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's envelope, cut as in our envelope-check and envelope-x: the frame's ends sit 32 units from the badge's centerline, so 16 stay clear at regular and 8 in bold.",
+    "drawing": "file-plus's plus (48 units) at the bottom right, centred where envelope-x has its x (204, 200).",
+    "fill": "Phosphor's envelope-fill with a white disc (radius 48) cut out under the badge, as envelope-check.",
+    "duotone": "The flap is tinted as in envelope-duotone."
+  }
+}

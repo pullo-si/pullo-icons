@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "sync off",
+    "no sync",
+    "sync disabled",
+    "auto refresh off",
+    "offline",
+    "paused",
+    "sync error"
+  ],
+  "categories": [
+    "arrows",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "arrows-clockwise",
+    "arrows-counter-clockwise",
+    "bell-slash",
+    "cloud-slash",
+    "wifi-slash"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's arrows-clockwise with the slash of its -slash icons from (48, 40) to (208, 216). The slash runs through the circle's centre: the lower arc runs into it, the upper arc stops 32 units from it (16 clear at regular). The few units of each arc beyond the slash (4° each) are left out rather than kept as nubs.",
+    "fill": "arrows-clockwise-fill (solid arrowheads, the arcs stay lines) with the same cut.",
+    "duotone": "The circle tinted as in arrows-clockwise-duotone, minus a band 24 wide on the upper-right side of the slash, as our image-slash."
+  }
+}

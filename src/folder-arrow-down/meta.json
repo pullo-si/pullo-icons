@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "download folder",
+    "save to folder",
+    "import folder",
+    "move into folder",
+    "directory download"
+  ],
+  "categories": [
+    "office",
+    "system",
+    "arrows"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "folder",
+    "folder-plus",
+    "folder-minus",
+    "file-arrow-down",
+    "cloud-arrow-down",
+    "download-simple"
+  ],
+  "frame": "folder",
+  "notes": {
+    "drawing": "Our folder-arrow-up turned over: the arrow of file-arrow-down on the centre folder-plus uses (128, 144).",
+    "bold": "The arrow is 8 units shorter (116 to 172), as file-arrow-down shortens its own in bold. The tab is 4 units taller and its slope steeper, as in Phosphor's bold folder."
+  }
+}

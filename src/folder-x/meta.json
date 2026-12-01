@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "delete folder",
+    "remove folder",
+    "folder error",
+    "close folder",
+    "directory",
+    "rejected"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "folder",
+    "folder-plus",
+    "folder-minus",
+    "folder-lock",
+    "x-circle",
+    "file-x"
+  ],
+  "frame": "folder",
+  "notes": {
+    "drawing": "Phosphor's folder with an x 40 units wide on the centre folder-plus uses (128, 144): five sixths of the 48-unit plus, as our user-x and as Phosphor's x-circle is smaller than plus-circle.",
+    "bold": "The tab is 4 units taller and its slope steeper, as in Phosphor's bold folder."
+  }
+}

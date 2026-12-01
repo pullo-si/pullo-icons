@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "task failed",
+    "rejected",
+    "remove from list",
+    "cancel",
+    "clear",
+    "inspection failed",
+    "audit"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clipboard",
+    "clipboard-text",
+    "file-x",
+    "calendar-x",
+    "x-circle"
+  ],
+  "frame": "clipboard",
+  "notes": {
+    "drawing": "Phosphor's clipboard with an x 40 units wide on the centre of our clipboard-plus (128, 144), five sixths of the plus as in our folder-x.",
+    "bold": "The x sits 4 units lower, as clipboard-check moves its check in bold."
+  }
+}

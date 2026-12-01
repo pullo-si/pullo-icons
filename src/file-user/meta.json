@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "profile",
+    "resume",
+    "cv",
+    "contact",
+    "personal file",
+    "account",
+    "owner",
+    "author"
+  ],
+  "categories": [
+    "office",
+    "people"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "file",
+    "file-plus",
+    "file-text",
+    "file-lock",
+    "user",
+    "folder-user"
+  ],
+  "frame": "file",
+  "notes": {
+    "drawing": "Phosphor's file with the person of our shield-user at four fifths of its size (head r 24, shoulders an arc of r 44 over 70 units), on the centre file-plus uses. The head keeps 16 units clear of the fold's corner.",
+    "bold": "The head is r 22 and 2 units lower, the shoulders 4 units lower, so 8 units stay between the head and the fold, which is 4 units bigger in bold."
+  }
+}

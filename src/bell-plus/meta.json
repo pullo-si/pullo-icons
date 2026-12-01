@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "add notification",
+    "new alert",
+    "subscribe",
+    "add reminder",
+    "notify me",
+    "follow"
+  ],
+  "categories": [
+    "communications",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "bell",
+    "bell-ringing",
+    "bell-slash",
+    "bell-simple",
+    "user-circle-plus",
+    "calendar-plus"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's bell (0.14 % of its ink uncovered at regular before the cut, see bell-dot), cut so its ends sit 32 units from the plus's centerlines: 16 stay clear at regular, 8 in bold. The plus covers the right shoulder, so the right side now starts where the arc meets the straight part (200, 104) instead of leaving a stub.",
+    "drawing": "file-plus's plus (48 units) at the top right (208, 48), where our image-plus puts its plus and near bell-dot's dot.",
+    "fill": "bell-fill with a white disc (radius 48) under the plus, which stays a line, as clock-plus and bell-dot.",
+    "duotone": "The bell tinted as in bell-duotone, minus the same disc."
+  }
+}

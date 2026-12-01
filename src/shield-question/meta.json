@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "security question",
+    "unknown",
+    "unverified",
+    "help",
+    "privacy",
+    "not sure",
+    "faq"
+  ],
+  "categories": [
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "shield",
+    "shield-warning",
+    "shield-check",
+    "shield-plus",
+    "question",
+    "seal-question"
+  ],
+  "frame": "shield",
+  "notes": {
+    "drawing": "Phosphor's shield with the question mark of our chat-question (Phosphor's question at five eighths), placed where shield-warning has its exclamation mark: hook top at 96, dot at 172.",
+    "bold": "chat-question's bold hook (an ellipse 50 by 38 with no straight stem, so it stays open at 24), 8 units lower; 8 units stay between hook and dot."
+  }
+}

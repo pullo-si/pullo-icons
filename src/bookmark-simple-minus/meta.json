@@ -1,0 +1,27 @@
+{
+  "tags": [
+    "remove bookmark",
+    "unsave",
+    "delete bookmark",
+    "reading list",
+    "unfavorite"
+  ],
+  "categories": [
+    "office",
+    "communications"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "bookmark-simple",
+    "bookmark",
+    "bookmarks-simple",
+    "folder-simple-minus",
+    "file-minus",
+    "calendar-minus"
+  ],
+  "frame": "bookmark-simple",
+  "notes": {
+    "drawing": "Phosphor's bookmark-simple with the minus of file-minus (48 units), where our bookmark-simple-plus has its plus."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "database connected",
+    "synced",
+    "backup complete",
+    "verified data",
+    "saved",
+    "online"
+  ],
+  "categories": [
+    "technology & development",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "database",
+    "hard-drives",
+    "stack",
+    "cylinder",
+    "check-circle",
+    "user-circle-check"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's database (top ellipse, body and middle band on its centerlines), cut so the frame's ends sit 32 units from the badge's centerlines, as our envelope-check: 16 stay clear at regular, 8 in bold. The badge sits at the bottom right (204, 204), the same place for -plus, -x and -check. Where the badge cuts the middle band in two, the right side stops at the band (y 128) and the band's short right end turns into it, so the side doesn't fork.",
+    "drawing": "The check of our envelope-check (48 by 32, arms at 45°).",
+    "fill": "database-fill with a white disc (radius 48) under the badge, which stays a line, as envelope-check.",
+    "duotone": "The top ellipse is tinted as in database-duotone."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "file error",
+    "corrupt file",
+    "invalid file",
+    "alert",
+    "attention",
+    "problem",
+    "exclamation"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "file",
+    "file-plus",
+    "file-x",
+    "file-text",
+    "shield-warning",
+    "warning-circle"
+  ],
+  "frame": "file",
+  "notes": {
+    "drawing": "Phosphor's file with the exclamation mark of shield-warning (a 40-unit line, the dot 36 units below its end), on the centre file-plus uses.",
+    "bold": "The line is 8 units shorter (114 to 146) and the dot 2 units higher, as shield-warning shortens its line in bold: 12 units stay between line and dot. The fold's lines sit 4 units further in (x 148, y 92), as in Phosphor's bold file."
+  }
+}

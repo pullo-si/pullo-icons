@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "edit file",
+    "rename",
+    "write",
+    "document",
+    "draft",
+    "compose",
+    "modify"
+  ],
+  "categories": [
+    "office",
+    "design"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "file",
+    "file-plus",
+    "file-text",
+    "pencil-simple",
+    "note-pencil",
+    "file-lock"
+  ],
+  "frame": "file",
+  "notes": {
+    "drawing": "Phosphor's file with the pencil of our calendar-pencil (pencil-simple's pencil, 45°, 31.11 units wide in a 72-unit square, band line 20 back from the end), moved 2 left and 2 down so its top end stays 15 units clear of the fold.",
+    "bold": "As in calendar-pencil: the pencil is drawn at 20 (a nested stroke-width the build keeps) in a 64-unit square without its band line, so it keeps its inside open and stays 8 units clear of the bottom. The fold's lines sit 4 units further in (x 148, y 92)."
+  }
+}

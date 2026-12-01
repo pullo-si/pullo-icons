@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "find user",
+    "search people",
+    "user search",
+    "lookup",
+    "find contact",
+    "directory",
+    "recruit"
+  ],
+  "categories": [
+    "people"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "user",
+    "user-plus",
+    "user-gear",
+    "user-focus",
+    "magnifying-glass",
+    "users"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Head and shoulders are the centerlines of Phosphor's user-plus, -minus, -gear and -check, as in our user-x (head r 60 at 108, 100; shoulders an arc of r 108.2 from 24, 200 to 192, 200).",
+    "drawing": "Phosphor's magnifying-glass made small, in the place user-gear has its gear: a lens of r 18 at (214, 132) with a 45° handle as long as the radius, as in magnifying-glass. The lens keeps 16 units clear of the head.",
+    "bold": "The lens and handle are drawn at 20 (a nested stroke-width the build keeps, as in our calendar-pencil): at 24 the lens closed into a dot. The lens is r 20, 4 units lower, with an 18-unit handle, so 10 units stay clear of the head.",
+    "fill": "user-fill (solid head and shoulders) with a solid lens, as magnifying-glass-fill."
+  }
+}

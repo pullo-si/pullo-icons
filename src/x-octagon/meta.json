@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "stop",
+    "error",
+    "blocked",
+    "forbidden",
+    "close",
+    "cancel",
+    "denied",
+    "failed"
+  ],
+  "categories": [
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "octagon",
+    "warning-octagon",
+    "x-circle",
+    "x-square",
+    "prohibit",
+    "hand-palm"
+  ],
+  "frame": "octagon",
+  "notes": {
+    "drawing": "Phosphor's octagon with the x of x-circle (64 units, on the centre), as warning-octagon puts warning-circle's mark in the same octagon."
+  }
+}

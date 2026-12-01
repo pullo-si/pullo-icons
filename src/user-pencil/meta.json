@@ -1,0 +1,31 @@
+{
+  "tags": [
+    "edit user",
+    "edit profile",
+    "rename",
+    "account settings",
+    "author",
+    "writer",
+    "modify user"
+  ],
+  "categories": [
+    "people"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "user",
+    "user-plus",
+    "user-gear",
+    "user-list",
+    "pencil-simple",
+    "note-pencil"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Head and shoulders are the centerlines of Phosphor's user-plus, -minus, -gear and -check, as in our user-x.",
+    "drawing": "pencil-simple's pencil (45°, square tip) made small, in the place user-gear has its gear: 28.3 units wide in a 52-unit square from (192, 104) to (244, 156), without the band line, which closed up at this size. Its tip points at the space between head and shoulders, 16 units clear of both.",
+    "bold": "As in our calendar-pencil, the pencil is drawn at 20 (a nested stroke-width the build keeps) and 31.1 units wide, so its inside stays open; 8 units stay clear of head and shoulders.",
+    "fill": "user-fill (solid head and shoulders) with a solid pencil, as pencil-simple-fill."
+  }
+}

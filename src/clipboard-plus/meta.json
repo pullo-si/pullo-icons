@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "add task",
+    "new entry",
+    "add to list",
+    "new checklist",
+    "paste",
+    "to-do"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "clipboard",
+    "clipboard-text",
+    "file-plus",
+    "calendar-plus",
+    "folder-plus"
+  ],
+  "frame": "clipboard",
+  "notes": {
+    "drawing": "Phosphor's clipboard with the plus of file-plus (48 units) centred between the clip and the bottom (128, 144), where our clipboard-check has its check.",
+    "bold": "The plus sits 4 units lower, as clipboard-check moves its check: the thicker clip pushed it towards the top."
+  }
+}

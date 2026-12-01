@@ -1,0 +1,32 @@
+{
+  "tags": [
+    "unlike",
+    "unfavorite",
+    "remove favorite",
+    "no love",
+    "dislike",
+    "unfollow",
+    "heartbreak"
+  ],
+  "categories": [
+    "games",
+    "health & wellness",
+    "communications"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "heart",
+    "heart-break",
+    "heart-straight",
+    "star",
+    "bell-slash",
+    "eye-slash"
+  ],
+  "frame": null,
+  "notes": {
+    "frame": "Phosphor's heart (centerlines of heart-duotone) with the slash of its -slash icons from (48, 40) to (208, 216): the lower-left part runs into the slash, the upper-right part stops 32 units from it, as our star-slash. The slash passes 32 units from the heart's dip, so the right lobe keeps its whole curve and a short piece of the left lobe's inner shoulder.",
+    "fill": "heart-fill with a white band 24 wide on the upper-right side of the slash, as our user-slash: the lower-left part meets the slash, the upper-right part keeps 16 clear.",
+    "duotone": "The heart tinted as in heart-duotone, minus the same band."
+  }
+}

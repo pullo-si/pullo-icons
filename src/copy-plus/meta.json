@@ -1,0 +1,28 @@
+{
+  "tags": [
+    "duplicate",
+    "copy to",
+    "add copy",
+    "clone",
+    "paste new",
+    "new copy"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": null,
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "copy",
+    "copy-simple",
+    "plus-square",
+    "clipboard",
+    "file-plus",
+    "folder-plus"
+  ],
+  "frame": "copy",
+  "notes": {
+    "drawing": "Phosphor's copy with the plus of file-plus (48 units) centred in the front square, as our copy-check centres its check."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tags": [
+    "add filter",
+    "new filter",
+    "filter",
+    "refine",
+    "sort",
+    "query"
+  ],
+  "categories": [
+    "office",
+    "system"
+  ],
+  "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/557",
+  "addedIn": "0.4.0",
+  "neighbours": [
+    "funnel",
+    "funnel-x",
+    "funnel-simple",
+    "funnel-simple-x",
+    "plus-circle",
+    "sliders-horizontal"
+  ],
+  "frame": "funnel",
+  "notes": {
+    "drawing": "Phosphor's funnel-x with a plus in place of its x: 48 units, the size of the x and of file-plus's plus, centred where the x is (216, 192). The funnel narrows there, so the frame needs no cut.",
+    "fill": "funnel-x-fill: the solid funnel with the plus beside it as a line."
+  }
+}
