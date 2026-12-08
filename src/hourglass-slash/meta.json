@@ -23,9 +23,9 @@
   ],
   "frame": null,
   "notes": {
-    "frame": "Phosphor's hourglass (corners r 8, waist at 128, 128) at 0.8 of its size about the centre (x 76.8 to 179.2, y 51.2 to 204.8), with the bell-slash slash at full length.",
-    "drawing": "The slash runs within 12 units of the hourglass's top-left to bottom-right diagonal, so that diagonal is left out and the slash stands in for it. At full size the slash ended on the hourglass's corners and read as its diagonal at 16 px; at 0.8 it overshoots both corners by about 30 units and reads as a slash. Cut by the usual rule: the top bar and the upper-right half of the other diagonal stop 32 units from the slash, the bottom bulb runs into it.",
-    "fill": "hourglass-fill at the same size, cut by a white band 16 units wide on the upper-right side of the slash.",
+    "frame": "Phosphor's hourglass (centerline x 64 to 192, y 32 to 224, corners r 8, waist at 128, 128) with the bell-slash slash.",
+    "drawing": "The slash runs within 14 units of the hourglass's top-left to bottom-right diagonal, so that diagonal is left out and the slash stands in for it. Cut by the usual rule (upper-right pieces stop 32 units from the slash) the other diagonal broke into two pieces and the icon read as a 'Z'; it crosses the slash whole, as the waist. The top-left and bottom-right corners follow the rule: the top bar starts 32 units from the slash, the left side's lower part and the bottom-right corner run into it.",
+    "fill": "hourglass-fill, cut by a white band 16 units wide on the upper-right side of the slash.",
     "duotone": "Both bulbs tinted, stopping at the slash on its upper-right side."
   }
 }
