@@ -25,9 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Direction A's horned body on the 45-degree diagonal of ph:guitar, unchanged. Round 2 neck: a single line 104 long (shorter than before), ending in a solid headstock offset to the upper side (a 40 by 16 parallelogram whose slanted end meets the neck), like a solid-body guitar's. Phosphor's two-line neck runs into our upper horn (22 units from the neck's axis), see alternative C.",
+    "drawing": "Round 3: an upright Strat-like body drawn on the 45-degree diagonal of ph:guitar: two horns flanking the neck (the bass horn longer), a pinched waist and a wider round lower bout, two pickups across it. Single-line neck, kept short, ending in a solid headstock offset to the bass side. Like ph:guitar it reaches further into the corners than a square icon.",
     "fill": "Body and headstock solid, the pickups cut out in white; the neck stays a line.",
     "duotone": "The body is tinted.",
-    "bold": "The pickups shrink from 44 to 28 units long so they keep clear of the body's edge."
+    "bold": "The pickups shrink from 44 to 32 units long and move 34 apart so they stay separate and clear of the edge."
   }
 }

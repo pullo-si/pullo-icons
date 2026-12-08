@@ -23,9 +23,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Round 2, after the maintainer's reference: a round frame seen from the front (radius 80), the skin's edge as an inner circle (radius 52) flattened by a chord at the lower right where the frame becomes the grip, one rung across the grip, and three half-disc jingles (radius 24) on the outer rim at the upper left. The reference's ladder of slots and five jingles closed up at 16 px.",
-    "fill": "The frame is a solid disc with the skin's edge and the rung cut in white (the rung stops 14 short of the rim); the jingles are solid.",
+    "drawing": "Round 3: a round frame seen from the front (radius 78) whose lower right is cut straight into a flat grip edge, parallel to the skin's flat edge (the skin a circle of radius 50 cut by a chord), so the grip is a straight band with round joins. No rung. Four half-disc jingles (radius 20) spaced evenly around the round part of the frame.",
+    "fill": "The frame is solid with the skin's edge cut in white; the jingles are solid.",
     "duotone": "The skin is tinted.",
-    "bold": "The skin's circle shrinks to radius 48 and its chord moves to 32, so the frame band stays open."
+    "bold": "The skin shrinks to radius 46 and its chord moves to 26 from the centre, so the frame band and the grip stay open."
   }
 }

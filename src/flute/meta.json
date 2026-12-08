@@ -26,10 +26,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Round 2, after the maintainer's reference: a recorder on the rising diagonal, head to the upper right. Mouthpiece with a rounded top and a short window slot, a wider joint band with convex sides, a straight body (48 wide) with three finger holes, and a flared foot. Upright, the same drawing read as a tower.",
+    "drawing": "Round 3, slimmer: a recorder on the rising diagonal, head to the upper right. The body is 36 wide (was 48), the head 40, the joint band 52 and the flared foot 60; the mouthpiece keeps its rounded top and window, the body its three finger holes.",
     "fill": "The whole outline is solid with the window and holes cut in white.",
     "duotone": "The whole outline is tinted.",
-    "dots": "The holes are radius-3 discs plus zero-length lines, so no stroke weight renders them with a hole.",
-    "bold": "The tube widens to 56, the band to 68 and the foot to 80, and the holes and window are discs (radius 9 and 7) without a stroke, so they stay open."
+    "dots": "The holes are filled discs of radius 6 without a stroke, the same in every line weight, so they stay open inside the slimmer tube; the window is a short line with its own stroke-width 8.",
+    "bold": "The tube widens to 44, the head to 48, the band to 60 and the foot to 68 so the holes and window stay open."
   }
 }

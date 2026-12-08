@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
-    <circle cx="134" cy="134" r="80" fill="currentColor" stroke="currentColor"/>
-    <path d="M66.5 176.93A24 24 0 0 1 54.07 130.57Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M60.11 103.33A24 24 0 0 1 90.97 66.56Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M116.74 55.88A24 24 0 0 1 164.56 60.07Z" fill="currentColor" stroke="currentColor"/>
-    <path d="M185.86 130.22A52 52 0 1 0 130.22 185.86Z" fill="none" stroke="#fff"/>
-    <path d="M158.04 158.04L180.67 180.67" fill="none" stroke="#fff"/>
+    <path d="M139.18 209.67A78 78 0 1 1 209.67 139.18Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M111.91 207.37A20 20 0 0 1 77.19 187.5Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M54.29 138.7A20 20 0 0 1 61.19 99.3Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M99.3 61.19A20 20 0 0 1 138.7 54.29Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M187.5 77.19A20 20 0 0 1 207.37 111.91Z" fill="currentColor" stroke="currentColor"/>
+    <path d="M181.68 126.32A50 50 0 1 0 126.32 181.68Z" fill="none" stroke="#fff"/>
   </g>
 </svg>

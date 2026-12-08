@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="24">
-    <path d="M157.46 56.95L173.01 41.39A16 16 0 0 1 195.64 41.39L212.61 58.36A16 16 0 0 1 212.61 80.99L197.05 96.54"/>
-    <path d="M153.21 52.7L201.3 100.79A20 20 0 0 1 181.5 120.59L133.41 72.5A20 20 0 0 1 153.21 52.7Z"/>
-    <path d="M137.66 76.75L64.12 150.28C54.22 160.18 42.9 163.01 31.59 165.84L88.16 222.41C90.99 211.1 93.82 199.78 103.72 189.88L177.25 116.34"/>
-    <circle cx="191.4" cy="62.6" r="7" fill="currentColor" stroke="none"/>
-    <circle cx="141.9" cy="112.1" r="9" fill="currentColor" stroke="none"/>
-    <circle cx="120.69" cy="133.31" r="9" fill="currentColor" stroke="none"/>
-    <circle cx="99.47" cy="154.53" r="9" fill="currentColor" stroke="none"/>
+    <path d="M160.29 59.77L175.84 44.21A16 16 0 0 1 198.47 44.21L209.79 55.53A16 16 0 0 1 209.79 78.16L194.23 93.71"/>
+    <path d="M156.05 55.53L198.47 97.95A20 20 0 0 1 178.67 117.75L136.25 75.33A20 20 0 0 1 156.05 55.53Z"/>
+    <path d="M141.9 80.98L68.36 154.52C58.47 164.42 47.15 167.25 35.84 170.08L83.92 218.16C86.75 206.85 89.58 195.53 99.48 185.64L173.02 112.1"/>
+    <path d="M188.57 59.77L194.23 65.43" stroke-width="8"/>
+    <circle cx="141.9" cy="112.1" r="6" fill="currentColor" stroke="none"/>
+    <circle cx="120.69" cy="133.31" r="6" fill="currentColor" stroke="none"/>
+    <circle cx="99.48" cy="154.52" r="6" fill="currentColor" stroke="none"/>
   </g>
 </svg>
