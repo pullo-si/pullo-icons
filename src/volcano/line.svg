@@ -2,7 +2,6 @@
   <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16">
     <path d="M40 200L104 104H152L216 200Z"/>
     <path d="M82.67 136H96A14 14 0 0 0 124 136H132A14 14 0 0 0 160 136H173.33"/>
-    <path d="M128 84V36"/>
-    <path d="M100 48A40 40 0 0 0 80 84M156 48A40 40 0 0 1 176 84"/>
+    <path d="M96 64C91 56 101 48 96 40M128 72C123 64 133 56 128 48C123 40 133 32 128 24M160 64C155 56 165 48 160 40"/>
   </g>
 </svg>

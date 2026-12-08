@@ -11,6 +11,7 @@
     "loot",
     "treasure",
     "finance",
+    "dollar",
     "coin"
   ],
   "categories": [
@@ -20,17 +21,17 @@
   "phosphorRequest": "https://github.com/phosphor-icons/homepage/issues/605",
   "addedIn": "0.4.0",
   "neighbours": [
-    "coins",
-    "piggy-bank",
-    "wallet",
     "money",
+    "currency-dollar",
+    "hand-coins",
+    "coins",
     "bag"
   ],
   "frame": null,
   "notes": {
-    "drawing": "Following the maintainer's reference: a sack tied at the top (a rounded tab that narrows to the neck, with the tie's end as a short hook rising to the right) and a stack of three coins overlapping its lower right. The bag's outline stops 16 units before the stack, as in the reference. The coins are ellipses (rx 36, ry 18, cubic curves as Phosphor's coins), 29 apart, so the top coin stays 20 open inside and 13 units stay between the coin edges.",
-    "bold": "The stack has two coins 38 apart instead of three (three closed up into a block with the 24 stroke), and the tie's hook is left out: it merged with the shoulder.",
-    "fill": "The bag solid, the stack solid with a 16-unit white margin around it and the coin edges cut as white lines that run out into that margin.",
-    "duotone": "Tints the bag up to the stack."
+    "drawing": "Round-2 alternative B, picked by the maintainer: a sack with a rounded body (corner radius 48 at the bottom), a band tied round the neck at y 64 that sticks out 8 units on each side, the cloth flaring above it to y 24, and a dollar sign on the front: Phosphor's currency-dollar-simple redrawn smaller by moving points (loops of radius 18, 72 tall, the stem 106 to 194). Replaces the round-2 version with a coin stack.",
+    "bold": "The dollar sign keeps the regular stroke (16, a nested stroke-width the build keeps) so its loops stay open at 24.",
+    "fill": "Body, neck band and top solid; the dollar sign cut out in white at regular width (its ends are round caps inside the solid).",
+    "duotone": "The body is tinted."
   }
 }

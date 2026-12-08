@@ -31,7 +31,7 @@
   "notes": {
     "frame": "Phosphor's map-pin outline with the ring left out (0.13 % of map-pin-plus's ink uncovered at regular when drawn with its plus), so frame is null: the compare overlay would count the missing ring.",
     "drawing": "A small user glyph inside the pin, clear of its outline: a head (radius 22, centre 128, 96) in place of the ring and shoulders as an arc (radius 52, centre 128, 170) that touches the head, as Phosphor's user does, and ends at (87.8, 137.1) and (168.2, 137.1), 32 units from the pin's centerline (16 clear in regular). The glyph's box (74 to 137) sits on the pin's centre.",
-    "fill": "Solid pin with the head and the shoulder line cut out; the shoulder line's round white caps end inside the solid.",
+    "fill": "Solid pin with the person cut out as two white shapes, as Phosphor's user-square-fill: the head (radius 22, centre 128, 88) and the shoulders (an arc of radius 44 from y 114, flat at y 150, x 86 to 170), with a collar of radius 36 round the head bitten out of the shoulders, so a solid neck band (14 wide) separates them. Corners rounded by a 4-unit white stroke. The head sits 8 higher than in the line weights so the glyph stays centred on the pin.",
     "duotone": "The whole pin tinted, as map-pin-plus-duotone."
   }
 }

@@ -24,9 +24,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Following the maintainer's reference: a cone (base 40 to 216 on y 200, a flat top from 104 to 152 at y 104), a lava line across it 32 below the top with two round drips (radius 14), and an eruption above the crater: a spout up the middle (y 84 to 36) and a splash arcing out and down on each side (radius 40). The reference's separate drops are drawn as two arcs; single drops closed up at 16 px.",
-    "fill": "As the reference: the cone solid with the lava line cut out across it (the cut runs past both slopes, so the cap is a separate solid piece), the spout and the splashes as lines.",
+    "drawing": "The round-2 cone (base 40 to 216 on y 200, a flat top from 104 to 152 at y 104) with its lava line 32 below the top and two round drips (radius 14), and round 1's three wavy smoke lines above the crater, as the maintainer asked: the middle one 48 tall (y 72 to 24, two waves), the outer ones 24 tall (y 64 to 40) at x 96 and 160, 32 apart. The middle line ends 32 above the crater (16 clear in regular).",
+    "fill": "The cone solid with the lava line cut out across it (the cut runs past both slopes, so the cap is a separate solid piece); the smoke as lines.",
     "duotone": "The cone tinted.",
-    "bold": "The lava line keeps the regular stroke (16, a nested stroke-width the build keeps) so the drips stay open; the spout starts 4 lower and the splashes move out by 4 so the gaps stay open at 24."
+    "bold": "The lava line keeps the regular stroke (16, a nested stroke-width the build keeps) so the drips stay open; the outer smoke lines move out to x 88 and 168 (40 apart, as round 1's bold) so the gaps stay open at 24."
   }
 }
