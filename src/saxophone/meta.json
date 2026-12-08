@@ -24,9 +24,10 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Round 3: the round-2 tube tilted like the emoji, with the bell lowered: the bend's arcs stop at their rightmost point and the bell rises straight up from there, flaring to the right into a level rim at about the middle of the body's height, as on a real saxophone where the bell turns up from the bottom curve. Single-line crook and mouthpiece curling up to the left. The whole drawing moved 8 left and 8 up to centre it.",
-    "fill": "The whole tube is solid; the crook stays a line.",
-    "duotone": "The tube is tinted.",
-    "bold": "No override: the narrow upper part of the tube closes, the bend and the bell stay open."
+    "drawing": "Round 6, round-5 alternative E: a single-line J tilted 15 degrees: the body tube runs down into a U-bend of radius 42, and the bell turns up out of the bend low, a curved, flared closed shape opening at about half the height with a straight rim. The crook and mouthpiece curl up to the left; two key dots inside the J.",
+    "fill": "The bell is solid; tube and crook stay lines. The bell's stroke and fill are separate elements: as one element Skia's path union left a sliver hole at the bell's bottom point.",
+    "duotone": "The bell is tinted.",
+    "dots": "The keys are filled discs of radius 6 without a stroke, the same size in every weight, so they don't touch the tube in bold.",
+    "bold": "The bell is bigger and its sides straighter (rim 96 wide instead of 80, 60 high instead of 50) so its opening stays open; the key dots move up by 14 and 18 to keep clear of the rim."
   }
 }

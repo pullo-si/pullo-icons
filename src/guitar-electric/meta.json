@@ -25,9 +25,9 @@
   ],
   "frame": null,
   "notes": {
-    "drawing": "Round 5: an upright Strat-like body drawn on the 45-degree diagonal of ph:guitar: two horns flanking the neck (the bass horn longer), a pinched waist and a wider round lower bout, two pickups across it. Single-line neck ending in a long, narrow solid headstock that continues in line with the neck: its lower edge runs straight on from the neck, the upper (peg) edge widens a little, and the tip is cut at an angle. No tuning pegs: stubs along the edge don't show at 20 px. Like ph:guitar it reaches further into the corners than a square icon (still inside ph:guitar's own reach).",
+    "drawing": "Round 6: an upright Strat-like body drawn on the 45-degree diagonal of ph:guitar: two horns flanking the neck (the bass horn longer), a pinched waist and a wider round lower bout, two pickups across it. The body is 92 % of round 5 and sits 6 units further down-left, so the single-line neck is 140 units long (was 114). The solid headstock continues in line with the neck (its lower edge runs straight on): it is widest just past the neck, 12 units on the peg side (28 outside), tapers to 9 and ends in a blunt point (about 90 degrees, softened by the round join). No tuning pegs: stubs along the edge don't show at 20 px. Moved 5 left to centre it; like ph:guitar it reaches further into the corners than a square icon, still inside ph:guitar's own reach.",
     "fill": "Body and headstock solid, the pickups cut out in white; the neck stays a line.",
     "duotone": "The body is tinted.",
-    "bold": "The pickups shrink from 44 to 32 units long and move 34 apart so they stay separate and clear of the edge."
+    "bold": "The pickups shrink to about 28 units long and sit 34 apart so they stay separate and clear of the edge."
   }
 }
