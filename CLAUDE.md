@@ -49,7 +49,7 @@ the maintainer:
 - Restate visual feedback as an exact change before editing. A cropped screenshot is a
   precise bug report: fix that spot, don't redesign.
 
-## Status (0.2.0 on npm since 2026-11-24; 0.3.0 ready, 94 icons)
+## Status (0.3.0 on npm and listed on Iconify; 0.4.0 ready, 174 icons)
 
 - Icons: the README table lists them all with their Phosphor requests; ROADMAP.md has
   the batches. Icons Phosphor has in its backlog carry `phosphorPlanned` and are

@@ -135,42 +135,42 @@ An existing Phosphor icon plus a mark: finished directly, without directions.
 
 | Icon | Request | Status |
 |---|---|---|
-| `folder-x`, `folder-arrow-down` | none | in progress |
-| `file-warning`, `file-user`, `file-pencil` | none | in progress |
-| `bookmark-simple-minus`, `bookmark-simple-x` | none | in progress |
-| `shield-question` | none | in progress |
-| `user-magnifying-glass`, `user-pencil` | none | in progress |
-| `copy-plus`, `clipboard-plus`, `clipboard-x` | none | in progress |
-| `envelope-plus`, `bell-plus` | none | in progress |
-| `arrows-clockwise-slash`, `heart-slash`, `x-octagon` | none | in progress |
-| `database-plus`, `database-x`, `database-check` | none | in progress |
-| `funnel-plus` | #557 | in progress |
+| `folder-x`, `folder-arrow-down` | none | done |
+| `file-warning`, `file-user`, `file-pencil` | none | done |
+| `bookmark-simple-minus`, `bookmark-simple-x` | none | done |
+| `shield-question` | none | done |
+| `user-magnifying-glass`, `user-pencil` | none | done |
+| `copy-plus`, `clipboard-plus`, `clipboard-x` | none | done |
+| `envelope-plus`, `bell-plus` | none | done |
+| `arrows-clockwise-slash`, `heart-slash`, `x-octagon` | none | done |
+| `database-plus`, `database-x`, `database-check` | none | done |
+| `funnel-plus` | #557 | done |
 
 ## Batch 9: time and clocks (0.4.0)
 
 | Icon | Request | Status |
 |---|---|---|
-| `clock-check`, `clock-x`, `clock-pause`, `clock-slash`, `clock-warning`, `clock-pencil` | none | in progress |
-| `clock-lock` | #879 | in progress |
-| `file-clock` | #969 | in progress |
-| `folder-simple-clock` | #966 | in progress |
-| `user-clock` | none | in progress |
-| `alarm-plus`, `alarm-check`, `alarm-slash`, `alarm-snooze` | none | in progress |
-| `timer-slash`, `hourglass-slash` | none | in progress |
-| `globe-clock`, `sundial` | none | in progress |
+| `clock-check`, `clock-x`, `clock-pause`, `clock-slash`, `clock-warning`, `clock-pencil` | none | done |
+| `clock-lock` | #879 | done |
+| `file-clock` | #969 | done |
+| `folder-simple-clock` | #966 | done |
+| `user-clock` | none | done |
+| `alarm-plus`, `alarm-check`, `alarm-slash`, `alarm-snooze` | none | done |
+| `timer-slash`, `hourglass-slash` | none | done |
+| `globe-clock`, `globe-simple-clock`, `sundial` | none | done |
 
 ## Batch 10: maps and geography (0.4.0)
 
 | Icon | Request | Status |
 |---|---|---|
-| `map-pin-x` | #406 (backlog has map-pin-slash) | in progress |
-| `map-pin-check`, `map-pin-star`, `map-pin-heart`, `map-pin-user` | none | in progress |
-| `globe-pin` | none | in progress |
-| `globe-europe` | #830 | in progress |
-| `route` | #1046 | in progress |
-| `flag-slash` | none | in progress |
-| `volcano` | #1119 | in progress |
-| `mountain`, `waterfall` | none | in progress |
+| `map-pin-x` | #406 (backlog has map-pin-slash) | done |
+| `map-pin-check`, `map-pin-star`, `map-pin-heart`, `map-pin-user` | none | done |
+| `globe-pin`, `globe-simple-pin` | none | done |
+| `globe-europe` | #830 | done |
+| `route` | #1046 | done |
+| `flag-slash` | none | done |
+| `volcano` | #1119 | done |
+| `mountain`, `waterfall` | none | done |
 
 ## Batch 11: music and instruments (0.4.0)
 
@@ -179,25 +179,25 @@ to `guitar` at 16 px.
 
 | Icon | Request | Status |
 |---|---|---|
-| `drum`, `drumsticks` | #739 | in progress |
-| `guitar-electric`, `violin`, `harp` | #739 | in progress |
-| `trumpet` | #782, #739 | in progress |
-| `saxophone`, `flute`, `accordion` | #739 | in progress |
-| `xylophone`, `tambourine`, `maracas` | #739 | in progress |
+| `drum`, `drumsticks` | #739 | done |
+| `guitar-electric`, `violin`, `harp` | #739 | done |
+| `trumpet` | #782, #739 | done |
+| `saxophone`, `flute`, `accordion` | #739 | done |
+| `xylophone`, `tambourine`, `maracas` | #739 | done |
 
 ## Batch 12: one-offs (0.4.0)
 
 | Icon | Request | Status |
 |---|---|---|
-| `turtle` option B | #276 | in progress: a more detailed turtle (plated shell, head with eye, legs) beside the current one |
-| `sun-moon`, `trash-arrow-up`, `replace`, `regex`, `spell-check`, `chart-gantt` | none | in progress |
-| `router` | #572 | in progress |
-| `section-sign` | #779 | in progress |
-| `line-weight` (was `line-width`) | #694 | in progress |
-| `money-bag` | #605 | in progress |
-| `gift-card` | #899 | in progress |
-| `package-open` | #506 | in progress |
-| `coffee-cup-takeaway` | #873 | in progress |
+| `turtle` option B | #276 | dropped: the current turtle stays |
+| `sun-moon`, `trash-arrow-up`, `trash-arrow-counter-clockwise`, `replace`, `regex`, `spell-check`, `chart-gantt` | none | done |
+| `router` | #572 | done |
+| `section-sign` | #779 | done |
+| `line-weight` (was `line-width`) | #694 | done |
+| `money-bag` | #605 | done |
+| `gift-card` | #899 | done |
+| `package-open` | #506 | done |
+| `coffee-cup-takeaway` | #873 | done |
 
 ## Later
 
